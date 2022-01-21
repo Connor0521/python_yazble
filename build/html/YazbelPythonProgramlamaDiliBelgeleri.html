@@ -161,7 +161,7 @@
     <script src="_static/underscore.js"></script>
     <script src="_static/doctools.js"></script>
     <script src="_static/translations.js"></script>
-    <link rel="canonical" href="python-istihza.yazbel.com/index.html" />
+    <link rel="canonical" href="https://python-istihza.yazbel.com/index.html" />
     <link rel="index" title="Dizin" href="genindex.html" />
     <link rel="search" title="Ara" href="search.html" />
 <!--[if lte IE 6]>
@@ -172,7 +172,8 @@
 <div class='header'><a href='https://yazbel.com'><img src="_static/logo.png"></a></div>
 
 <ul class='navbar'>
-    <li class="forum"><a href="http://forum.yazbel.com">forum</a></li>
+    <li><a href="http://forum.yazbel.com">forum</a></li>
+    <li><a href="https://github.com/yazbel/python-istihza">github</a></li>
     <li><a href="YazbelPythonProgramlamaDiliBelgeleri.pdf">pdf</a></li>
     <li><a href="YazbelPythonProgramlamaDiliBelgeleri.epub">epub</a></li>
     <li><a href="YazbelPythonProgramlamaDiliBelgeleri.html">html</a></li>
@@ -60515,6 +60516,7 @@ hem de daha çok kişiye ulaşmasını sağlayacaktır.</p>
 <li><p><a class="reference internal" href="#yunus-kale" id="id50">Yunus Kale</a></p></li>
 <li><p><a class="reference internal" href="#adem-kurtipek" id="id51">Adem Kurtipek</a></p></li>
 <li><p><a class="reference internal" href="#ali-sezisli" id="id52">Ali Sezişli</a></p></li>
+<li><p><a class="reference internal" href="#ekrem-dincel" id="id53">Ekrem Dinçel</a></p></li>
 </ul>
 </div>
 <section id="hakan-demiral">
@@ -61163,6 +61165,15 @@ düzeltildi.</p></li>
 </ul>
 </div></blockquote>
 </section>
+<section id="ekrem-dincel">
+<h3><a class="toc-backref" href="#id53">Ekrem Dinçel</a><a class="headerlink" href="#ekrem-dincel" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<blockquote>
+<div><ul class="simple">
+<li><p>Belgelerin tekrardan PDF ve EPUB olarak inşa edilmesini sağladı.</p></li>
+<li><p>Bozuk linkleri düzeltti.</p></li>
+</ul>
+</div></blockquote>
+</section>
 </section>
 </div>
 </section>
@@ -61183,29 +61194,50 @@ düzeltildi.</p></li>
 <div class='addcomment'>Yorumlar</div>
 
 <div class='how-to-use'>
-<h3>Önemli Not</h3>
-Eğer yazdığınız yorum içinde kod kullanacaksanız kodlarınızı
-<span class='tag'>&lt;pre&gt;&lt;code&gt;</span> etiketleri içine alın. Örneğin:
+    <h3>Önemli Not</h3>
+    Sorularınızı yorumlarda dile getirmek yerine <a href="https://forum.yazbel.com/">Yazbel Forumu</a>nda sorarsanız çok daha hızlı cevap alabilirsiniz.
+    <br>
+    Belgelerdeki bir hata veya eksiği dile getirecekseniz lütfen yorumları kullanmak yerine <a href="https://github.com/yazbel/python-istihza/issues">Github</a>'da bir konu (issue) açın.
+    <br>
+    Eğer yazdığınız yorum içinde kod kullanacaksanız kodlarınızı
+    <span class='tag'>&lt;pre&gt;&lt;code&gt;</span> etiketleri içine alın. Örneğin:
 
-<pre>
-    <span class='tag'>&lt;pre&gt;&lt;code class="python"&gt;</span>
-    <span class='keyword'>print</span>(<span class='string'>"Merhaba Dünya!"</span>)
-    <span class='tag'>&lt;/code&gt;&lt;/pre&gt;</span>
-</pre>
-
-Sorularınızı yorumlarda dile getirmek yerine <a href="https://forum.yazbel.com/">Yazbel Forumu</a>nda sorarsanız çok daha hızlı cevap alabilirsiniz.
+    <pre>
+        <span class='tag'>&lt;pre&gt;&lt;code class="python"&gt;</span>
+        <span class='keyword'>print</span>(<span class='string'>"Merhaba Dünya!"</span>)
+        <span class='tag'>&lt;/code&gt;&lt;/pre&gt;</span>
+    </pre>
 </div>
 
-<div id="disqus_thread"></div>
-<script type="text/javascript">
-    /* * * CONFIGURATION VARIABLES * * */
-    var disqus_shortname = 'istihza';
 
-    /* * * DON'T EDIT BELOW THIS LINE * * */
-    (function() {
-        var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
-        dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
-        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+<div id="disqus_thread"></div>
+<script>
+    /**
+     *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT 
+     *  THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR 
+     *  PLATFORM OR CMS.
+     *  
+     *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT: 
+     *  https://disqus.com/admin/universalcode/#configuration-variables
+     */
+    /*
+    var disqus_config = function () {
+        // Replace PAGE_URL with your page's canonical URL variable
+        this.page.url = PAGE_URL;  
+        
+        // Replace PAGE_IDENTIFIER with your page's unique identifier variable
+        this.page.identifier = PAGE_IDENTIFIER; 
+    };
+    */
+    
+    (function() {  // REQUIRED CONFIGURATION VARIABLE: EDIT THE SHORTNAME BELOW
+        var d = document, s = d.createElement('script');
+        
+        // IMPORTANT: Replace EXAMPLE with your forum shortname!
+        s.src = 'https://istihza.disqus.com/embed.js';
+        
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
     })();
 </script>
 
@@ -61253,8 +61285,8 @@ Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" 
     </div> 
 
 <div class="footer">
-		&copy; Copyright 2007-2021, Fırat Özgül | <a href="https://yazbel.com">yazbel.com</a>.
-Son güncelleme: 06.10.2021.
+		&copy; Copyright 2007-2022, Fırat Özgül | <a href="https://yazbel.com">yazbel.com</a>.
+Son güncelleme: 21.01.2022.
 	<a href="http://sphinx-doc.org/">Sphinx</a> 4.2.0 kullanılarak oluşturuldu.
 <br>
 <br>
