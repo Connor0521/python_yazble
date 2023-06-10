@@ -342,7 +342,7 @@ Bu yüzden, hangi GNU/Linux dağıtımını veya hangi Windows sürümünü kull
 <section id="farkli-python-surumleri">
 <h3>Farklı Python Sürümleri<a class="headerlink" href="#farkli-python-surumleri" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
 <p>Eğer daha önce Python programlama dili ile ilgili araştırma yaptıysanız, şu anda piyasada iki farklı Python serisinin olduğu dikkatinizi çekmiş olmalı.
-21.01.2022 tarihi itibariyle piyasada olan en yeni Python sürümleri Python 2.7.15 ve Python 3.7.0‘dır.</p>
+10.06.2023 tarihi itibariyle piyasada olan en yeni Python sürümleri Python 2.7.15 ve Python 3.7.0‘dır.</p>
 <p>Eğer bir Python sürümü 2 sayısı ile başlıyorsa (mesela 2.7.15), o sürüm Python 2.x serisine aittir.
 Yok eğer bir Python sürümü 3 sayısı ile başlıyorsa (mesela 3.7.0), o sürüm Python 3.x serisine aittir.</p>
 <p>Peki neden piyasada iki farklı Python sürümü var ve bu bizim için ne anlama geliyor?</p>
@@ -640,7 +640,7 @@ llvm ncurses xz tk libffi python-pyopenssl git
 </section>
 <section id="yeni-surumlerin-kurulumu">
 <h5>Yeni Sürümlerin Kurulumu<a class="headerlink" href="#yeni-surumlerin-kurulumu" title="Bu başlık için kalıcı bağlantı">¶</a></h5>
-<p><cite>pyenv</cite> için gerekli ayarları yaptıktan sonra yeni bir Python sürümü kurabilmek için tek yapmanız gereken <code class="docutils literal notranslate"><span class="pre">pyenv</span> <span class="pre">install</span> <span class="pre">&lt;python-sürümü&gt;</span></code> şeklinde bir komut çalıştırmaktır. <code class="docutils literal notranslate"><span class="pre">&lt;python-sürümü&gt;</span></code> kısmına yazağımız sürüm bilgisi <code class="docutils literal notranslate"><span class="pre">pyenv</span> <span class="pre">install</span> <span class="pre">--list</span></code> sonuçları ile aynı isimde olmalıdır. Python 3.8.5 sürümünü kurmak için yapmanız gereken aşağıdaki komutu çalıştırmaktır:</p>
+<p><cite>pyenv</cite> için gerekli ayarları yaptıktan sonra yeni bir Python sürümü kurabilmek için tek yapmanız gereken <code class="docutils literal notranslate"><span class="pre">pyenv</span> <span class="pre">install</span> <span class="pre">&lt;python-sürümü&gt;</span></code> şeklinde bir komut çalıştırmaktır. <code class="docutils literal notranslate"><span class="pre">&lt;python-sürümü&gt;</span></code> kısmına yazacağımız sürüm bilgisi <code class="docutils literal notranslate"><span class="pre">pyenv</span> <span class="pre">install</span> <span class="pre">--list</span></code> sonuçları ile aynı isimde olmalıdır. Python 3.8.5 sürümünü kurmak için yapmanız gereken aşağıdaki komutu çalıştırmaktır:</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>pyenv install 3.8.5
 </pre></div>
 </div>
@@ -739,7 +739,7 @@ Bu bölümde, her bir kurulum türü için Python3’ün nasıl çalıştırıla
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>python
 </pre></div>
 </div>
-<p>Ancak daha önce de dediğimiz gibi, 21.01.2022 tarihi itibariyle pek çok GNU/Linux dağıtımında öntanımlı olarak Python2 kuruludur.
+<p>Ancak daha önce de dediğimiz gibi, 10.06.2023 tarihi itibariyle pek çok GNU/Linux dağıtımında öntanımlı olarak Python2 kuruludur.
 Dolayısıyla <code class="docutils literal notranslate"><span class="pre">python</span></code> komutunu verdiğinizde çalışan sürüm muhtemelen Python2 olacaktır.
 Bu yüzden sistemimizde öntanımlı olarak hangi sürümün kurulu olduğuna ve <code class="docutils literal notranslate"><span class="pre">python</span></code> komutunun hangi sürümü başlattığına çok dikkat etmelisiniz.</p>
 <p>Yine daha önce de söylediğimiz gibi, sisteminizde hem Python2 hem de Python3 zaten kurulu durumda olabilir.
@@ -748,7 +748,7 @@ O yüzden yukarıdaki komutu bir de <code class="docutils literal notranslate"><
 </section>
 <section id="python3-u-depodan-kuranlar">
 <h4>Python3’ü Depodan Kuranlar<a class="headerlink" href="#python3-u-depodan-kuranlar" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
-<p>Dediğimiz gibi, 21.01.2022 tarihi itibariyle GNU/Linux dağıtımlarında öntanımlı Python sürümü ağırlıklı olarak Python2’dir.
+<p>Dediğimiz gibi, 10.06.2023 tarihi itibariyle GNU/Linux dağıtımlarında öntanımlı Python sürümü ağırlıklı olarak Python2’dir.
 Dolayısıyla <code class="docutils literal notranslate"><span class="pre">python</span></code> komutu Python’ın 2.x sürümlerini çalıştırır.
 Bu durumdan ötürü, herhangi bir çakışmayı önlemek için GNU/Linux dağıtımları Python3 paketini farklı bir şekilde adlandırma yoluna gider.
 Şu anda piyasada bulunan dağıtımların ezici çoğunluğu Python3 paketini ‘python3’ şeklinde adlandırıyor.
@@ -759,7 +759,7 @@ O yüzden GNU/Linux kullanıcıları, eğer paket yöneticilerini kullanarak Pyt
 <p>Bu komutun ardından şuna benzer bir ekranla karşılaşmış olmalısınız:</p>
 <div class="screenshot docutils container">
 <p><cite>yazbel&#64;ubuntu:~$</cite> # python3
-Python 3.7.0 (default, 21.01.2022, 12:24:55)
+Python 3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux
 Type “help”, “copyright”, “credits” or “license” for more information.
 &gt;&gt;&gt;</p>
@@ -1007,7 +1007,7 @@ Bunun için komut satırına ulaşın ve orada şu komutu çalıştırın:</p>
 <p>Bu komutu verdiğinizde şuna benzer bir ekranla karşılaşacaksınız:</p>
 <div class="screenshot docutils container">
 <p><cite>C:\Users\yazbel&gt;</cite> python3
-Python 3.7.0 (v3.7.0:c0e311e010fc, 21.01.2022, 12:24:55) [MSC v.1600 32 bit (Intel)] on win32
+Python 3.7.0 (v3.7.0:c0e311e010fc, 10.06.2023, 12:24:55) [MSC v.1600 32 bit (Intel)] on win32
 Type “help”, “copyright”, “credits” or “license” for more information.
 &gt;&gt;&gt;</p>
 </div>
@@ -1111,7 +1111,7 @@ Dolayısıyla <code class="docutils literal notranslate"><span class="pre">pytho
 Dolayısıyla Python’ı bir önceki bölümde anlattığımız şekilde çalıştırdığımız zaman şuna benzer bir ekranla karşılaşacağımızın farkındayız:</p>
 <div class="screenshot docutils container">
 <p><cite>yazbel&#64;ubuntu:~$</cite> # python3
-Python 3.7.0 (default, 21.01.2022, 12:24:55)
+Python 3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux
 Type “help”, “copyright”, “credits” or “license” for more information.
 &gt;&gt;&gt;</p>
@@ -1133,8 +1133,8 @@ Mesela Python’ın etkileşimli kabuğunda <code class="docutils literal notran
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">cd</span> <span class="n">Desktop</span>
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="n">cd</span> <span class="n">Desktop</span>
-             <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="n">cd</span> <span class="n">Desktop</span>
+<span class="w">             </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">invalid syntax</span>
 </pre></div>
 </div>
@@ -1210,8 +1210,7 @@ Biraz sonra başka veri tiplerini de inceleyeceğiz.</p>
 <p>Dikkat ederseniz <cite>“Merhaba Zalim Dünya!”</cite> adlı karakter dizisini tırnak içinde gösterdik.
 Bu da çok önemli bir bilgidir.
 Eğer bu cümleyi tırnak içine almazsak programımız hata verecektir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt; Merhaba Zalim Dünya!
-
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt; Merhaba Zalim Dünya!
   File &quot;&lt;stdin&gt;&quot;, line 1
     Merhaba Zalim Dünya!
                 ^
@@ -1761,15 +1760,15 @@ Etkileşimli kabuk zaten bu kelimeleri değişken adı olarak kullanmanıza izin
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">elif</span> <span class="o">=</span> <span class="s2">&quot;hoş kız&quot;</span>
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="k">elif</span> <span class="o">=</span> <span class="s2">&quot;hoş kız&quot;</span>
-       <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="k">elif</span> <span class="o">=</span> <span class="s2">&quot;hoş kız&quot;</span>
+<span class="w">       </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">invalid syntax</span>
 
 <span class="gp">&gt;&gt;&gt; </span><span class="k">as</span> <span class="o">=</span> <span class="s2">&quot;kare&quot;</span>
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="k">as</span> <span class="o">=</span> <span class="s2">&quot;kare&quot;</span>
-     <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="k">as</span> <span class="o">=</span> <span class="s2">&quot;kare&quot;</span>
+<span class="w">     </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">invalid syntax</span>
 
 <span class="gp">&gt;&gt;&gt; </span><span class="kc">False</span> <span class="o">=</span> <span class="mi">45</span>
@@ -2607,14 +2606,14 @@ yeri?</p>
 olsak da, bu tırnak tipi çoğunlukla sadece birden fazla satıra yayılmış karakter
 dizilerini tanımlamada kullanılır. Örneğin şöyle bir ekran çıktısı vermek
 istediğinizi düşünün:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>[H]=========HARMAN========[-][o][x]
-|                                 |
-|     Programa Hoşgeldiniz!       |
-|           Sürüm 0.8             |
-|    Devam etmek için herhangi    |
-|       bir düğmeye basın.        |
-|                                 |
-|=================================|
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">[H]=========HARMAN========[-][o][x]</span>
+<span class="go">|                                 |</span>
+<span class="go">|     Programa Hoşgeldiniz!       |</span>
+<span class="go">|           Sürüm 0.8             |</span>
+<span class="go">|    Devam etmek için herhangi    |</span>
+<span class="go">|       bir düğmeye basın.        |</span>
+<span class="go">|                                 |</span>
+<span class="go">|=================================|</span>
 </pre></div>
 </div>
 <p>Böyle bir çıktı verebilmek için eğer tek veya çift tırnak kullanmaya
@@ -2635,7 +2634,7 @@ tırnakları kullanmaktır:</p>
 <p>Burada bazı şeyler dikkatinizi çekmiş olmalı. Gördüğünüz gibi, üç tırnaklı yapı
 öteki tırnak tiplerine göre biraz farklı davranıyor. Şimdi şu örneğe bakın:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;&quot;&quot;Game Over!</span>
-<span class="gp">...</span><span class="s2"></span>
+<span class="gp">...</span>
 </pre></div>
 </div>
 <p>Buraya çok dikkatli bakın. Karakter dizisine üç tırnakla başladıktan sonra,
@@ -3861,8 +3860,8 @@ bir hata almadığımızı görüyorsunuz. Yukarıdaki kodlarda hata almamızı 
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;İstanbul&#39;</span><span class="n">un</span> <span class="mi">5</span> <span class="n">günlük</span> <span class="n">hava</span> <span class="n">durumu</span> <span class="n">tahmini</span><span class="s1">&#39;)</span>
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;İstanbul&#39;</span><span class="n">un</span> <span class="mi">5</span> <span class="n">günlük</span> <span class="n">hava</span> <span class="n">durumu</span> <span class="n">tahmini</span><span class="s1">&#39;)</span>
-                      <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;İstanbul&#39;</span><span class="n">un</span> <span class="mi">5</span> <span class="n">günlük</span> <span class="n">hava</span> <span class="n">durumu</span> <span class="n">tahmini</span><span class="s1">&#39;)</span>
+<span class="w">                      </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">invalid syntax</span>
 </pre></div>
 </div>
@@ -3953,8 +3952,8 @@ bastığımızda Python bize bir hata mesajı gösterir:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Python 1990 yılında Guido Van Rossum</span>
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Python 1990 yılında Guido Van Rossum</span>
-                                                <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Python 1990 yılında Guido Van Rossum</span>
+<span class="w">                                                </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">EOL while scanning string literal</span>
 </pre></div>
 </div>
@@ -4360,7 +4359,7 @@ gösterecektir:</p>
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
 <span class="gr">SyntaxError</span>: <span class="n">(unicode error) &#39;unicodeescape&#39; codec can&#39;t decode bytes in</span>
-<span class="go">position 16-18: truncated \uXXXX escape</span>
+<span class="x">position 16-18: truncated \uXXXX escape</span>
 </pre></div>
 </div>
 <p>Belki sağda solda ‘UNICODE’ diye bir şey duymuşsunuzdur. Eğer şimdiye kadar
@@ -4398,7 +4397,7 @@ sağına ekliyor. Gelin kendi kendimize birkaç deneme çalışması yapalım:</
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
 <span class="gr">SyntaxError</span>: <span class="n">(unicode error) &#39;unicodeescape&#39; codec can&#39;t decode bytes in</span>
-<span class="go">position 0-4: truncated \uXXXX escape</span>
+<span class="x">position 0-4: truncated \uXXXX escape</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, eğer <cite>\u</cite> kaçış dizisinden sonra doğru bir kod konumu
@@ -4500,7 +4499,7 @@ bakın:</p>
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
 <span class="gr">SyntaxError</span>: <span class="n">(unicode error) &#39;unicodeescape&#39; codec can&#39;t decode bytes in</span>
-<span class="go">position 0-1: malformed \N character escape</span>
+<span class="x">position 0-1: malformed \N character escape</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, herhangi bir karşılığı olmayan bir uzun ad belirttiğimizde
@@ -4561,7 +4560,7 @@ olmamız gerektiğini bilelim yeter:</p>
 
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
 <span class="gr">SyntaxError</span>: <span class="n">(unicode error) &#39;unicodeescape&#39; codec can&#39;t decode bytes in</span>
-<span class="go">position 2-4: truncated \UXXXXXXXX escape</span>
+<span class="x">position 2-4: truncated \UXXXXXXXX escape</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, Python <cite>\x</cite> ifadesinden sonra onaltılı bir sayı belirtmenizi
@@ -4665,16 +4664,16 @@ açarak bu tırnağı etkisizleştiriyor. Böylece sanki karakter dizisini tanı
 kapanış tırnağını hiç yazmamışız gibi bir sonuç ortaya çıkıyor:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Kaçış dizisi: </span><span class="se">\&quot;</span><span class="s2">)</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Kaçış dizisi: </span><span class="se">\&quot;</span><span class="s2">)</span>
-                              <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Kaçış dizisi: </span><span class="se">\&quot;</span><span class="s2">)</span>
+<span class="w">                              </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">EOL while scanning string literal</span>
 </pre></div>
 </div>
 <p>Üstelik bu durumu, <cite>r</cite> adlı kaçış dizisi de engelleyemiyor:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;Kaçış dizisi: </span><span class="se">\&quot;</span><span class="s2">)</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;Kaçış dizisi: </span><span class="se">\&quot;</span><span class="s2">)</span>
-                               <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="nb">print</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;Kaçış dizisi: </span><span class="se">\&quot;</span><span class="s2">)</span>
+<span class="w">                               </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">EOL while scanning string literal</span>
 </pre></div>
 </div>
@@ -5275,7 +5274,7 @@ Dolayısıyla yukarıdaki ifadenin ekrana çıktı olarak verilebilmesi için o 
 </pre></div>
 </div>
 <p>Programınızı bu şekilde tekrar çalıştırdığınızda şöyle bir çıktı alıyoruz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Merhaba Zalim Dünya!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Merhaba Zalim Dünya!</span>
 </pre></div>
 </div>
 <p>Bu oldukça basit bir örnekti. Şimdi biraz daha karmaşık bir örnek verelim.</p>
@@ -5626,7 +5625,7 @@ yazabildik:</p>
 </pre></div>
 </div>
 <p>Bu programı çalıştırdığımızda şöyle bir çıktı alacağımızı biliyorsunuz:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Merhaba Mübeccel!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Merhaba Mübeccel!</span>
 </pre></div>
 </div>
 <p>Bu programın ne kadar sıkıcı olduğunu herhalde söylemeye gerek yok. Bu programda
@@ -6259,7 +6258,7 @@ aşağı yuvarlamak olsaydı şöyle bir şey yapabilirdik:</p>
 <span class="go">543.34</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">int</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
 <span class="go">543</span>
-<span class="go">&gt;&gt;&gt;</span>
+<span class="gp">&gt;&gt;&gt;</span>
 </pre></div>
 </div>
 <p>Aşağı değil de yukarı yuvarlamak istersek en son elde ettiğimiz <cite>543</cite> değerine bir eklemek yeterli olurdu.</p>
@@ -6503,8 +6502,8 @@ aslında durum hiç de öyle değil. Neden mi?</p>
 </pre></div>
 </div>
 <p>Bu komut şöyle bir çıktı vermiş olmalı:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Merhaba Python!
-None
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Merhaba Python!</span>
+<span class="go">None</span>
 </pre></div>
 </div>
 <div class="admonition note">
@@ -6663,18 +6662,18 @@ noktada Python’daki küçük ama önemli bir konuya değinelim bu bölümü ka
 <p>Burada belli ki adres çubuğuna <code class="docutils literal notranslate"><span class="pre">fdkgd.com</span></code> diye bir URL
 yazmışız, ama böyle bir internet adresi olmadığı için, kullandığımız internet
 tarayıcısı bize şöyle bir mesaj vermiş:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Hata! Google Chrome fdkgd.com sitesini bulamadı
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Hata! Google Chrome fdkgd.com sitesini bulamadı
 </pre></div>
 </div>
 <p>Şimdi de <code class="docutils literal notranslate"><span class="pre">dadasdaf.com</span></code> adresini arayalım…</p>
 <p>Yine böyle bir adres olmadığı için, bu defa tarayıcımız bize şöyle bir uyarı
 gösterecek:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Hata! Google Chrome dadasdaf.com sitesini bulamadı
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Hata! Google Chrome dadasdaf.com sitesini bulamadı
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, hata mesajlarında değişen tek yer, aradığımız sitenin adresi.
 Yani internet tarayıcımız bu hata için şöyle bir taslağa sahip:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Hata! Google Chrome ... sitesini bulamadı
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Hata! Google Chrome ... sitesini bulamadı
 </pre></div>
 </div>
 <p>Burada <cite>…</cite> ile gösterdiğimiz yere, bulunamayan URL yerleştiriliyor. Peki böyle
@@ -6691,7 +6690,7 @@ bir şeyi Python programlama dili ile nasıl yapabiliriz?</p>
 programı rahatlıkla yazabiliyoruz.</p>
 <p>Peki ya biz kullanıcının girdiği internet adresini mesela tırnak içinde
 göstermek istersek ne olacak? Yani örneğin şöyle bir çıktı vermek istersek:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Hata! Google Chrome &#39;fdsfd.com&#39; sitesini bulamadı
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Hata! Google Chrome &#39;fdsfd.com&#39; sitesini bulamadı
 </pre></div>
 </div>
 <p>Bunun için yine karakter dizisi birleştirme yönteminden yararlanabilirsiniz:</p>
@@ -6815,7 +6814,7 @@ dilekçe taslağını doldurmak inanılmaz zor ve vakit alıcı olacaktır. Halb
 bunların hiçbirine gerek yok. Çünkü Python bize bu tür durumlarda kullanılmak
 üzere çok pratik bir araç sunuyor. Şimdi çok dikkatlice inceleyin şu kodları:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">dilekçe</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;</span>
-<span class="s2">                                                    tarih: </span><span class="si">{}</span><span class="s2"></span>
+<span class="s2">                                                    tarih: </span><span class="si">{}</span>
 
 
 <span class="s2">T.C.</span>
@@ -6831,12 +6830,12 @@ bunların hiçbirine gerek yok. Çünkü Python bize bu tür durumlarda kullanı
 
 <span class="s2">        İmza</span>
 
-<span class="s2">Ad              : </span><span class="si">{}</span><span class="s2"></span>
-<span class="s2">Soyad           : </span><span class="si">{}</span><span class="s2"></span>
-<span class="s2">T.C. Kimlik No. : </span><span class="si">{}</span><span class="s2"></span>
-<span class="s2">Adres           : </span><span class="si">{}</span><span class="s2"></span>
-<span class="s2">Tel.            : </span><span class="si">{}</span><span class="s2"></span>
-<span class="s2">Ekler           : </span><span class="si">{}</span><span class="s2"></span>
+<span class="s2">Ad              : </span><span class="si">{}</span>
+<span class="s2">Soyad           : </span><span class="si">{}</span>
+<span class="s2">T.C. Kimlik No. : </span><span class="si">{}</span>
+<span class="s2">Adres           : </span><span class="si">{}</span>
+<span class="s2">Tel.            : </span><span class="si">{}</span>
+<span class="s2">Ekler           : </span><span class="si">{}</span>
 <span class="s2">&quot;&quot;&quot;</span>
 
 
@@ -7205,10 +7204,10 @@ basıyoruz ve nihai olarak şöyle bir görüntü elde ediyoruz:</p>
 <span class="gp">... </span>     <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;sayı 10&#39;dan büyüktür!&quot;</span><span class="p">)</span>
 <span class="gp">...</span>
 <span class="go">sayı 10&#39;dan büyüktür!</span>
-<span class="go">&gt;&gt;&gt;</span>
+<span class="gp">&gt;&gt;&gt;</span>
 </pre></div>
 </div>
-<p>Demek ki <cite>250</cite> sayısı <cite>10</cite>’dan büyükmüş! Ne büyük bir buluş! Merak etmeyin, daha
+<p>Demek ki <cite>255</cite> sayısı <cite>10</cite>’dan büyükmüş! Ne büyük bir buluş! Merak etmeyin, daha
 çok şey öğrendikçe daha mantıklı programlar yazacağız. Burada amacımız işin
 temelini kavramak. Bunu da en iyi, (çok mantıklı olmasa bile) basit programlar
 yazarak yapabiliriz.</p>
@@ -7503,8 +7502,8 @@ yazarsak ne olur?</p>
 çalıştırıp ne demek istediğimizi daha iyi anlayabilirsiniz. Eğer yukarıda olduğu
 gibi <code class="docutils literal notranslate"><span class="pre">if</span></code> deyimlerini art arda sıralar ve son olarak da bir <code class="docutils literal notranslate"><span class="pre">else</span></code> bloğu
 tanımlarsak, ekrana ilk bakışta anlamsız gibi görünen bir çıktı verilecektir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>evet, elma bir meyvedir...
-elma gerçekten bir meyve midir?
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">evet, elma bir meyvedir...</span>
+<span class="go">elma gerçekten bir meyve midir?</span>
 </pre></div>
 </div>
 <p>Burada olan şey şu:</p>
@@ -7535,8 +7534,8 @@ dikkate alır ve sanki yukarıdaki örnek şöyleymiş gibi davranır:</p>
 <p>Bu tür durumlarda <code class="docutils literal notranslate"><span class="pre">else</span></code> deyimi bir önceki <code class="docutils literal notranslate"><span class="pre">if</span></code> bloğundan önce gelen bütün
 <code class="docutils literal notranslate"><span class="pre">if</span></code> bloklarını görmezden gelir ve böylece şu anlamsız görünen çıktı elde
 edilir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>evet, elma bir meyvedir...
-elma gerçekten bir meyve midir?
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">evet, elma bir meyvedir...</span>
+<span class="go">elma gerçekten bir meyve midir?</span>
 </pre></div>
 </div>
 <p>Sözün özü, kullanıcının cevabı ‘elma’ olduğu için, yukarıdaki çıktıda yer alan
@@ -7581,8 +7580,8 @@ ikinci <code class="docutils literal notranslate"><span class="pre">if</span></c
 gördüğünde sadece bir önceki <code class="docutils literal notranslate"><span class="pre">if</span></code> bloğunu dikkate aldığı ve kullanıcının
 cevabı da ‘b’ olmadığı için ekrana <cite>Peki, biraz daha sohbet edelim!</cite> çıktısını
 veriyor ve ilk bakışta tuhaf görünen şöyle bir çıktı üretiyor:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Güle güle!
-Peki, biraz daha sohbet edelim!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Güle güle!</span>
+<span class="go">Peki, biraz daha sohbet edelim!</span>
 </pre></div>
 </div>
 <p>Dolayısıyla, eğer programınızda bir <code class="docutils literal notranslate"><span class="pre">else</span></code> bloğuna yer verecekseniz, ondan
@@ -8509,7 +8508,7 @@ karşılıklarını gösteren bir uygulama yazabiliriz:</p>
 </div>
 <p>Bu programda eğer kullanıcı <cite>100</cite>’den büyük ya da <cite>0</cite>’dan küçük bir sayı girerse
 <cite>Böyle bir not yok</cite> uyarısı alacaktır. 0-100 arası notlarda ise, her bir not
-aralığına karşılık gelen harf görüntülecektir. Eğer isterseniz yukarıdaki
+aralığına karşılık gelen harf görüntülenecektir. Eğer isterseniz yukarıdaki
 kodları şu şekilde de kısaltabilirsiniz:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Notunuz: &quot;</span><span class="p">))</span>
 
@@ -9490,7 +9489,7 @@ Python3 yerine Python2’de verseydik şöyle bir çıktı alacaktık:</p>
 <p><cite>version_info</cite> ve <cite>version</cite> değişkenlerinin verdikleri çıktının birbirlerinden
 farklı yapıda olduğuna dikkat edin. <cite>version</cite> değişkeni, <cite>version_info</cite>
 değişkeninden farklı olarak şöyle bir çıktı verir:</p>
-<pre class="literal-block">'3.7.0 (default, 21.01.2022, 12:24:55)
+<pre class="literal-block">'3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux'</pre>
 <p><cite>version_info</cite> değişkeninin verdiği çıktı bizim şu anda yazmak istediğimiz
 programa daha uygun. Bunun neden böyle olduğunu biraz sonra siz de
@@ -9592,9 +9591,9 @@ belirtiyoruz. Böylece programımızın Python’ın 2.x sürümlerinde Türkçe
 karakterler yüzünden çökmesini önlüyoruz.</p>
 <p>Ama burada bir problem daha var. Programımız Türkçe karakterler yüzünden
 çökmüyor çökmemesine ama, bu defa da Türkçe karakterleri düzgün göstermiyor:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Python&#39;Ä±n 2.x sÃ¼rÃ¼mlerinden birini kullanÄ±yorsunuz.
-ProgramÄ± Ã§alÄ±ÅŸtÄ±rabilmek iÃ§in sisteminizde Python&#39;Ä±n
-3.x sÃ¼rÃ¼mlerinden biri kurulu olmalÄ±.
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Python&#39;Ä±n 2.x sÃ¼rÃ¼mlerinden birini kullanÄ±yorsunuz.</span>
+<span class="go">ProgramÄ± Ã§alÄ±ÅŸtÄ±rabilmek iÃ§in sisteminizde Python&#39;Ä±n</span>
+<span class="go">3.x sÃ¼rÃ¼mlerinden biri kurulu olmalÄ±.</span>
 </pre></div>
 </div>
 <p>Programımızı Python’ın 2.x sürümlerinden biri ile çalıştıranların uyarı mesajını
@@ -9633,7 +9632,7 @@ denetlemeye yarayan iki farklı değişken var. Bunlardan biri <cite>version</ci
 <cite>version_info</cite>.</p>
 <p>Python3’te bu değişkenlerin şu çıktıları verdiğiniz biliyoruz:</p>
 <p><strong>version</strong>:</p>
-<pre class="literal-block">'3.7.0 (default, 21.01.2022, 12:24:55)
+<pre class="literal-block">'3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux'</pre>
 <p><strong>version_info</strong>:</p>
 <pre class="literal-block">sys.version_info(major=|major3|, minor=|minor3|, micro=|micro3|, releaselevel='final', serial=0)</pre>
@@ -9675,7 +9674,7 @@ bakın:</p>
 </div>
 <p>Bildiğiniz gibi, <cite>version</cite> değişkeni Python’ın <cite>3.x</cite> sürümlerinde şuna benzer
 bir çıktı veriyor:</p>
-<pre class="literal-block">'3.7.0 (default, 21.01.2022, 12:24:55)
+<pre class="literal-block">'3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux'</pre>
 <p>İşte biz burada <cite>in</cite> işlecini kullanarak, <cite>version</cite> değişkeninin verdiği
 karakter dizisi içinde ‘3.2’ diye bir ifade aradık.</p>
@@ -10147,15 +10146,15 @@ yerleştirerek arka planda hangi kodların hangi çıktıları verdiğini izleme
 <code class="docutils literal notranslate"><span class="pre">bool(tekrar</span> <span class="pre">&lt;=</span> <span class="pre">3)</span></code> ifadesinin çıktısını ekrana yazdırarak arka tarafta neler
 olup bittiğini canlı canlı görme imkanına kavuştuk.</p>
 <p>Yukarıdaki programı çalıştırdığımızda şuna benzer çıktılar görüyoruz:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>tekrar:  1
-Nasılsınız, iyi misiniz? evet
-bool değeri:  True
-tekrar:  2
-Nasılsınız, iyi misiniz? evet
-bool değeri:  True
-tekrar:  3
-Nasılsınız, iyi misiniz? evet
-bool değeri:  False
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">tekrar:  1</span>
+<span class="go">Nasılsınız, iyi misiniz? evet</span>
+<span class="go">bool değeri:  True</span>
+<span class="go">tekrar:  2</span>
+<span class="go">Nasılsınız, iyi misiniz? evet</span>
+<span class="go">bool değeri:  True</span>
+<span class="go">tekrar:  3</span>
+<span class="go">Nasılsınız, iyi misiniz? evet</span>
+<span class="go">bool değeri:  False</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, <cite>tekrar</cite> değişkeninin değeri her döngüde <cite>1</cite> artıyor. <code class="docutils literal notranslate"><span class="pre">tekrar</span>
@@ -10865,7 +10864,7 @@ alması gerekiyor. Aksi halde Python bize şöyle bir hata verecektir:</p>
 </pre></div>
 </div>
 <p>Yani:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>SözDizimiHatası: ``break`` döngü dışında ..
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">SözDizimiHatası: ``break`` döngü dışında ..</span>
 </pre></div>
 </div>
 </section>
@@ -11393,8 +11392,8 @@ nasıl yapılacağını az çok tahmin ettiğinizi zannediyorum:</p>
 <span class="n">d2</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
 </pre></div>
 </div>
-<p>Burada bir öncekinden farklı olarak <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">not</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">d2_satırlar</span></code> kodu yerine,
-doğal olarak, <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">d2_satırlar</span></code> kodunu kullandığımıza dikkat edin.</p>
+<p>Burada bir öncekinden farklı olarak <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">not</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">d1_satırlar</span></code> kodu yerine,
+doğal olarak, <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">i</span> <span class="pre">in</span> <span class="pre">d1_satırlar</span></code> kodunu kullandığımıza dikkat edin.</p>
 <p>Dosyalar üzerinde yaptığımız işlemleri tamamladıktan sonra <code class="docutils literal notranslate"><span class="pre">close()</span></code> metodu
 ile bunları kapatmayı unutmuyoruz:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">d1</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
@@ -11407,7 +11406,7 @@ ile bunları kapatmayı unutmuyoruz:</p>
 <p>Yukarıdaki örneklerde içerik karşılaştırmaya ilişkin birkaç örnek verdik. Şimdi
 yine bilgilerimizi pekiştirmek için başka bir konuya ilişkin örnekler verelim.</p>
 <p>Mesela elimizde şöyle bir metin olduğunu varsayalım:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Bu programlama dili Guido Van Rossum adlı Hollandalı bir programcı
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Bu programlama dili Guido Van Rossum adlı Hollandalı bir programcı
 tarafından 90’lı yılların başında geliştirilmeye başlanmıştır. Çoğu insan,
 isminin Python olmasına aldanarak, bu programlama dilinin, adını piton
 yılanından aldığını düşünür. Ancak zannedildiğinin aksine bu programlama
@@ -11543,23 +11542,23 @@ yerleştirerek bu döngünün verdiği çıktıları inceliyoruz. Bu arada, amac
 hizmet etmeyen satırları da yorum içine alarak etkisizleştirdiğimize dikkat
 edin.</p>
 <p>Çıktıya baktığımız zaman, şöyle bir durumla karşılaşıyoruz:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Bu programlama dili Guido Van Rossum adlı Hollandalı bir programcı
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Bu programlama dili Guido Van Rossum adlı Hollandalı bir programcı</span>
 
-tarafından 90’lı yılların başında geliştirilmeye başlanmıştır. Çoğu insan,
+<span class="go">tarafından 90’lı yılların başında geliştirilmeye başlanmıştır. Çoğu insan,</span>
 
-isminin Python olmasına aldanarak, bu programlama dilinin, adını piton
+<span class="go">isminin Python olmasına aldanarak, bu programlama dilinin, adını piton</span>
 
-yılanından aldığını düşünür. Ancak zannedildiğinin aksine bu programlama dilinin
+<span class="go">yılanından aldığını düşünür. Ancak zannedildiğinin aksine bu programlama dilinin</span>
 
-adı piton yılanından gelmez. Guido Van Rossum bu programlama dilini, The Monty
+<span class="go">adı piton yılanından gelmez. Guido Van Rossum bu programlama dilini, The Monty</span>
 
-Python adlı bir İngiliz komedi grubunun, Monty Python’s Flying Circus adlı
+<span class="go">Python adlı bir İngiliz komedi grubunun, Monty Python’s Flying Circus adlı</span>
 
-gösterisinden esinlenerek adlandırmıştır. Ancak her ne kadar gerçek böyle olsa
+<span class="go">gösterisinden esinlenerek adlandırmıştır. Ancak her ne kadar gerçek böyle olsa</span>
 
-da, Python programlama dilinin pek çok yerde bir yılan figürü ile temsil
+<span class="go">da, Python programlama dilinin pek çok yerde bir yılan figürü ile temsil</span>
 
-edilmesi neredeyse bir gelenek halini almıştır.
+<span class="go">edilmesi neredeyse bir gelenek halini almıştır.</span>
 </pre></div>
 </div>
 <p>Burada her bir satır ayrı bir karakter dizisidir. Eğer her bir satırın ayrı bir
@@ -12275,14 +12274,17 @@ değiliz. Yani <code class="docutils literal notranslate"><span class="pre">asse
 </pre></div>
 </div>
 <p>Bu kodumuzu çalıştırdığımızda:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Merhaba! Adın ne? Ali
-Hoşgeldiniz.
-&gt;&gt;&gt;
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Merhaba! Adın ne? Ali</span>
+<span class="go">Hoşgeldiniz.</span>
+<span class="gp">&gt;&gt;&gt;</span>
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">giriş</span></code> değişkenimizin uzunluğu <code class="docutils literal notranslate"><span class="pre">0</span></code> olmadığı için bir hata verilmedi. Şimdi
 aynı kodu çalıştırıp hiçbir şey yazmadan <code class="docutils literal notranslate"><span class="pre">enter</span></code> tuşuna basalım:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Merhaba! Adın ne?
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="o">..</span> <span class="n">code</span><span class="o">-</span><span class="n">block</span><span class="p">::</span> <span class="n">pycon</span>
+</pre></div>
+</div>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt; Merhaba! Adın ne?
 Traceback (most recent call last):
   File &quot;C:\Users\Kullanıcı\Desktop\assert_ifadesi.py&quot;, line 2, in &lt;module&gt;
     assert len(giriş) != 0 , &quot;İsim bölümü boş.&quot;
@@ -13834,7 +13836,7 @@ sürümünü bir karakter dizisi olarak veriyordu:</p>
 </pre></div>
 </div>
 <p>Buradan şu çıktıyı alıyoruz:</p>
-<pre class="literal-block">'3.7.0 (default, 21.01.2022, 12:24:55)
+<pre class="literal-block">'3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux'</pre>
 <p>Bu çıktıda, kullandığımız Python sürümünün dışında başka birtakım bilgiler de
 var. İşte biz eğer istersek, bu bölümde öğrendiğimiz bilgileri kullanarak bu
@@ -14215,7 +14217,7 @@ herhangi bir bölme işlemine tabi tutulmadan tek parça olarak kaldı.</p>
 <p><code class="docutils literal notranslate"><span class="pre">split()</span></code> metoduyla son bir örnek verip yolumuza devam edelim.</p>
 <p>Bildiğiniz gibi <cite>sys</cite> modülünün <cite>version</cite> değişkeni bize bir karakter dizisi
 veriyor:</p>
-<pre class="literal-block">'3.7.0 (default, 21.01.2022, 12:24:55)
+<pre class="literal-block">'3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux'</pre>
 <p>Bu karakter dizisi içinden yalnızca sürüm kısmını ayıklamak için karakter
 dizilerinin dilimlenme özelliğinden yararlanabiliyoruz:</p>
@@ -14456,9 +14458,9 @@ problemi var. Şu örneği dikkatlice inceleyin:</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
   File <span class="nb">&quot;C:\Python33\lib\encodings\cp857.py&quot;</span>, line <span class="m">19</span>, in <span class="n">encode</span>
-    <span class="k">return</span> <span class="n">codecs</span><span class="o">.</span><span class="n">charmap_encode</span><span class="p">(</span><span class="nb">input</span><span class="p">,</span><span class="bp">self</span><span class="o">.</span><span class="n">errors</span><span class="p">,</span><span class="n">encoding_map</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+<span class="w">    </span><span class="k">return</span> <span class="n">codecs</span><span class="o">.</span><span class="n">charmap_encode</span><span class="p">(</span><span class="nb">input</span><span class="p">,</span><span class="bp">self</span><span class="o">.</span><span class="n">errors</span><span class="p">,</span><span class="n">encoding_map</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
 <span class="gr">UnicodeEncodeError</span>: <span class="n">&#39;charmap&#39; codec can&#39;t encode character &#39;\u0307&#39; in position</span>
-<span class="go">1: character maps to &lt;undefined&gt;</span>
+<span class="x">1: character maps to &lt;undefined&gt;</span>
 </pre></div>
 </div>
 <p>Buradaki problem ‘İ’ harfinden kaynaklanıyor. Python programlama dili bu harfi
@@ -15061,11 +15063,11 @@ hariç geri kalan kısmı ile ‘İ’ harfini birleştir.</p></li>
 <p>Bu kodlar ‘i’ harfinin karakter dizisinin yalnızca en başında yer aldığı
 durumlarda düzgün çalışacaktır. Bu kodlar mesela şu karakter dizisini düzgün
 büyütemez:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="n">on</span> <span class="n">iki</span> <span class="n">ada</span>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>on iki ada
 </pre></div>
 </div>
 <p>Aynı şekilde bu kodlar şu karakter dizisini de büyütemez:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>hükümet istifa!
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>hükümet istifa!
 </pre></div>
 </div>
 <p>Çünkü bu karakter dizilerinde ‘i’ harfi karakter dizisini oluşturan kelimelerin
@@ -15550,11 +15552,11 @@ değişkeninin değerini <cite>False</cite> yapıyoruz:</p>
 <p>Daha sonra da <cite>kontrol</cite> değişkeninin durumuna göre kullanıcıya parolanın
 onaylandığı veya onaylanmadığı bilgisini veriyoruz. Buna göre eğer <cite>kontrol</cite>
 değişkeninin değeri <cite>True</cite> ise şu çıktıyı veriyoruz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Parolanız onaylandı!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Parolanız onaylandı!</span>
 </pre></div>
 </div>
 <p>Aksi halde şu çıktıyı veriyoruz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Parolanızda aynı harfi bir kez kullanabilirsiniz!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Parolanızda aynı harfi bir kez kullanabilirsiniz!</span>
 </pre></div>
 </div>
 <p>Yukarıdakine benzer durumların dışında <code class="docutils literal notranslate"><span class="pre">count()</span></code> metodunu şöyle durumlarda da
@@ -15571,11 +15573,11 @@ kullanabilirsiniz:</p>
 kelime içinde kaç kez geçtiğini bulmak. <code class="docutils literal notranslate"><span class="pre">count()</span></code> metodunu kullanarak bu işi
 çok kolay bir şekilde halledebiliyoruz. Kullanıcının mesela ‘adana’ kelimesini
 girdiğini varsayarsak yukarıdaki program şöyle bir çıktı verecektir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>a harfi adana kelimesinde 3 kez geçiyor!
-d harfi adana kelimesinde 1 kez geçiyor!
-a harfi adana kelimesinde 3 kez geçiyor!
-n harfi adana kelimesinde 1 kez geçiyor!
-a harfi adana kelimesinde 3 kez geçiyor!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">a harfi adana kelimesinde 3 kez geçiyor!</span>
+<span class="go">d harfi adana kelimesinde 1 kez geçiyor!</span>
+<span class="go">a harfi adana kelimesinde 3 kez geçiyor!</span>
+<span class="go">n harfi adana kelimesinde 1 kez geçiyor!</span>
+<span class="go">a harfi adana kelimesinde 3 kez geçiyor!</span>
 </pre></div>
 </div>
 <p>Ancak burada şöyle bir problem var: ‘adana’ kelimesi içinde birden fazla geçen
@@ -15585,9 +15587,9 @@ geçtiğini rapor ediyor. İstediğiniz davranış bu olabilir. Ama bazı duruml
 her harfin kelime içinde kaç kez geçtiği bilgisinin yalnızca bir kez
 raporlanmasını isteyebilirsiniz. Yani siz yukarıdaki gibi bir çıktı yerine şöyle
 bir çıktı elde etmek istiyor olabilirsiniz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>a harfi adana kelimesinde 3 kez geçiyor!
-d harfi adana kelimesinde 1 kez geçiyor!
-n harfi adana kelimesinde 1 kez geçiyor!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">a harfi adana kelimesinde 3 kez geçiyor!</span>
+<span class="go">d harfi adana kelimesinde 1 kez geçiyor!</span>
+<span class="go">n harfi adana kelimesinde 1 kez geçiyor!</span>
 </pre></div>
 </div>
 <p>Böyle bir çıktı elde edebilmek için şöyle bir program yazabilirsiniz:</p>
@@ -16890,7 +16892,7 @@ sağlar. Peki ‘alfanümerik’ nedir?</p>
 <p>Daha önce bahsettiğimiz metotlardan hatırlayacaksınız:</p>
 <p>Alfabetik karakter dizileri, alfabe harflerinden oluşan karakter dizileridir.</p>
 <p>Sayısal karakter dizileri, sayılardan oluşan karakter dizileridir.</p>
-<p>Alfanümerik karakter dizileri ise bunun birleşimidir. Yani sayı ve harflerden
+<p>Alfanümerik karakter dizileri ise bunun birleşimidir. Yani sayı ve/veya harflerden
 oluşan karakter dizilerine alfanümerik karakter dizileri adı verilir. Örneğin şu
 karakter dizisi alfanümerik bir karakter dizisidir:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="s2">&quot;123abc&quot;</span>
@@ -17123,9 +17125,12 @@ olacaktır.</p>
 programınızda belirlediğiniz ölçütlere uyup uymadığını tespit etmek. Eğer
 kullanıcı tarafından belirlenen parola uygunsa ona şu çıktıyı göstermek
 istiyorsunuz (parolanın <cite>b5tY6g</cite> olduğunu varsayalım):</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Girdiğiniz parola (b5tY6g) kurallara uygun bir paroladır!
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="o">..</span> <span class="n">code</span><span class="o">-</span><span class="n">block</span><span class="p">::</span> <span class="n">pycon</span>
 </pre></div>
 </div>
+<blockquote>
+<div><p>Girdiğiniz parola (b5tY6g) kurallara uygun bir paroladır!</p>
+</div></blockquote>
 <p>Bu çıktıyı elde etmek için şöyle bir kod yazabilirsiniz:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="n">parola</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;parola: &quot;</span><span class="p">)</span>
 
@@ -17216,7 +17221,7 @@ tutmazsa Python bize bir hata mesajı gösterecektir. Mesela:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Benim adım </span><span class="si">%s</span><span class="s2">, soyadım </span><span class="si">%s</span><span class="s2">&quot;</span> <span class="o">%</span><span class="s2">&quot;istihza&quot;</span><span class="p">)</span>
 
 <span class="gt">Traceback (most recent call last):</span>
-    <span class="n">File</span> <span class="s2">&quot;&lt;stdin&gt;&quot;</span><span class="p">,</span> <span class="n">line</span> <span class="mi">1</span><span class="p">,</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="w">    </span><span class="n">File</span> <span class="s2">&quot;&lt;stdin&gt;&quot;</span><span class="p">,</span> <span class="n">line</span> <span class="mi">1</span><span class="p">,</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
 <span class="gr">TypeError</span>: <span class="n">not enough arguments for format string</span>
 </pre></div>
 </div>
@@ -17335,7 +17340,7 @@ yetinecektir. Sayıların başında <cite>%</cite> işaretini göremeyeceğiz.</
 <span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">%%</span><span class="s2">s&quot;</span> <span class="o">%</span><span class="n">i</span><span class="p">)</span>
 <span class="gp">...</span>
 <span class="gt">Traceback (most recent call last):</span>
-    <span class="n">File</span> <span class="s2">&quot;&lt;stdin&gt;&quot;</span><span class="p">,</span> <span class="n">line</span> <span class="mi">2</span><span class="p">,</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="w">    </span><span class="n">File</span> <span class="s2">&quot;&lt;stdin&gt;&quot;</span><span class="p">,</span> <span class="n">line</span> <span class="mi">2</span><span class="p">,</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
 <span class="gr">TypeError</span>: <span class="n">not all arguments converted during string formatting</span>
 </pre></div>
 </div>
@@ -17409,31 +17414,31 @@ elde edebilirsiniz:</p>
 kullanarak yapabileceklerimiz bunlarla da sınırlı değildir. Mesela size şöyle
 bir soru sorduğumu düşünün: Acaba aşağıdaki içeriğe sahip bir <cite>HTML</cite> şablonunu
 nasıl elde edebiliriz?</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>&lt;html&gt;
-    &lt;head&gt;
-        &lt;title&gt; {{ sayfa başlığı }} &lt;/title&gt;
-    &lt;/head&gt;
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span> {{ sayfa başlığı }} <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
 
-    &lt;body&gt;
-        &lt;h1&gt; {{ birinci seviye başlık }} &lt;/h1&gt;
-        &lt;p&gt;Web sitemize hoşgeldiniz! Konumuz: {{ konu }}&lt;/p&gt;
-    &lt;/body&gt;
-&lt;/html&gt;
+    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+        <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span> {{ birinci seviye başlık }} <span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+        <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Web sitemize hoşgeldiniz! Konumuz: {{ konu }}<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </pre></div>
 </div>
 <p>Burada bütün değişkenler tek bir değere sahip olacak. Örneğin değişkenimiz
 <cite>Python Programlama Dili</cite> ise yukarıdaki şablon şöyle bir <cite>HTML</cite> sayfası
 üretecek:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>&lt;html&gt;
-    &lt;head&gt;
-        &lt;title&gt; Python Programlama Dili &lt;/title&gt;
-    &lt;/head&gt;
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span> Python Programlama Dili <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
 
-    &lt;body&gt;
-        &lt;h1&gt; Python Programlama Dili &lt;/h1&gt;
-        &lt;p&gt;Web sitemize hoşgeldiniz! Konumuz: Python Programlama Dili&lt;/p&gt;
-    &lt;/body&gt;
-&lt;/html&gt;
+    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+        <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span> Python Programlama Dili <span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+        <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Web sitemize hoşgeldiniz! Konumuz: Python Programlama Dili<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </pre></div>
 </div>
 <p>Aklınıza ilk olarak şöyle bir çözüm gelmiş olabilir:</p>
@@ -18371,7 +18376,7 @@ daha iyi anlamanıza yardımcı olacaktır.</p>
 <p>Bu sefer format() fonksiyonuna belirli bir yer göstermediğimiz için sırasıyla ilgili alanlara verdiğimiz parametreleri dolduracak. Zaten bir parametre ve bir alan olduğu için yukarıdaki örnekle aynı çıktıyı alacağız. format() fonksiyonunu bu kadar hatırlamak yeter, hadi f-string’lere geçelim!</p>
 <section id="kullanim">
 <h3>Kullanım<a class="headerlink" href="#kullanim" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p>String nedir hepimiz biliyoruz, Türkçeye karakter dizisi olarak çeviriyoruz. Bu yapıya da f-string diyoruz çünkü bu yapıyı kullanmak istediğimiz stringin (karakter dizisinin) başına <strong>f</strong> veya <strong>F</strong> ekliyoruz. Yani bir ön ek ekleyerek Python’a artık onun normal, sıradan bir karakter dizisi olmadığını ve bir ön işlemden geçmesi gerektiğini belirtiyoruz.:</p>
+<p>String nedir hepimiz biliyoruz, Türkçeye karakter dizisi olarak çeviriyoruz. Bu yapıya da f-string diyoruz çünkü bu yapıyı kullanmak istediğimiz stringin (karakter dizisinin) başına <strong>f</strong> veya <strong>F</strong> ekliyoruz. Yani bir ön ek ekleyerek Python’a artık onun normal, sıradan bir karakter dizisi olmadığını ve bir ön işlemden geçmesi gerektiğini belirtiyoruz:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="s2">&quot;Selam Dünya!&quot;</span> <span class="c1"># Normal bir karakter dizisi</span>
 <span class="sa">f</span><span class="s2">&quot;Selam Dünya!&quot;</span> <span class="c1"># Bu artık bir f-string</span>
 </pre></div>
@@ -18380,49 +18385,43 @@ daha iyi anlamanıza yardımcı olacaktır.</p>
 <p class="admonition-title">Not</p>
 <p>f-string’leri kullanabilmeniz için Python 3.6 ya da daha yeni bir sürüm kullanmamız gerektiğini unutmayalım!</p>
 </div>
-<p>Bu örnekte f-string’imizin normal bir karakter dizisinden farkı yok gibi görünüyor. Aslında şuanlık bir farkı yok. Çünkü biz <strong>f-string</strong>’in özelliklerini henüz kullanmadık. Yukarıda format() fonksiyonu için yazdığımız örneği bir de f-string için yazalım.:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="n">isim</span> <span class="o">=</span> <span class="s1">&#39;Buğra&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Selam </span><span class="si">{</span><span class="n">isim</span><span class="si">}</span><span class="s1">!&#39;</span><span class="p">)</span>
+<p>Bu örnekte f-string’imizin normal bir karakter dizisinden farkı yok gibi görünüyor. Aslında şuanlık bir farkı yok. Çünkü biz <strong>f-string</strong>’in özelliklerini henüz kullanmadık. Yukarıda format() fonksiyonu için yazdığımız örneği bir de f-string için yazalım:</p>
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">isim</span> <span class="o">=</span> <span class="s1">&#39;Buğra&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Selam </span><span class="si">{</span><span class="n">isim</span><span class="si">}</span><span class="s1">!&#39;</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Bu örneği de çalıştırdığınızda yukarıdaki örneklerin çıktılarıyla aynı çıktıyı verdiğini göreceksiniz. Ama çok daha düzenli bir görünümle elde ettik bu sefer aynı çıktıyı. format() fonksiyonuna ilgileneceği kısımları, işlem yapacağı kısımları, süslü parantezler ile belirttiğimizi biliyoruz. f-string için de aynı şey geçerli ancak ufak bir farkla. Artık harici bir işlem yapılıp karakter dizimiz düzenlenmiyor, işlemler doğrudan karakter dizimiz içinde gerçekleştirilip yerini kendi alıyor!</p>
-<p>Bir örnek daha hazırlayalım ve üzerinde konuşalım.:</p>
+<p>Bir örnek daha hazırlayalım ve üzerinde konuşalım:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">isim</span> <span class="o">=</span> <span class="s1">&#39;Buğra&#39;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">yas</span> <span class="o">=</span> <span class="mi">18</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s1">&#39;Onun adı </span><span class="si">{</span><span class="n">isim</span><span class="si">}</span><span class="s1"> ve o </span><span class="si">{</span><span class="n">yas</span><span class="si">}</span><span class="s1"> yaşında.&#39;</span>
 <span class="go">&#39;Onun adı Buğra ve o 18 yaşında.&#39;</span>
 </pre></div>
 </div>
-<dl>
-<dt>Aynı örneği format() fonksiyonu ile de yazıp arasındaki farka bakalım.::</dt><dd><div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">isim</span> <span class="o">=</span> <span class="s1">&#39;Buğra&#39;</span>
+<p>Aynı örneği format() fonksiyonu ile de yazıp arasındaki farka bakalım:</p>
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">isim</span> <span class="o">=</span> <span class="s1">&#39;Buğra&#39;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">yas</span> <span class="o">=</span> <span class="mi">18</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="s2">&quot;Onun adı </span><span class="si">{}</span><span class="s2"> ve o </span><span class="si">{}</span><span class="s2"> yaşında.&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">isim</span><span class="p">,</span> <span class="n">yas</span><span class="p">)</span>
 <span class="go">&#39;Onun adı Buğra ve o 18 yaşında.&#39;</span>
 </pre></div>
 </div>
-</dd>
-</dl>
 <p>Yukarıdaki kodu en basit haliyle değişken isimleri kullanmadan yazdım, yani değişkenleri sırasıyla ilgili yerlere yerleştirecek. Buna rağmen f-string örneğimizdekinden çok daha uzun oldu ve okunabilirlik azaldı.</p>
-<dl>
-<dt>Aynı zamanda f-string’lerin içinde Python işlemleri de yapabiliriz.::</dt><dd><div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">birinci_rakam</span> <span class="o">=</span> <span class="mi">5</span>
+<p>Aynı zamanda f-string’lerin içinde Python işlemleri de yapabiliriz:</p>
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">birinci_rakam</span> <span class="o">=</span> <span class="mi">5</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">ikinci_rakam</span> <span class="o">=</span> <span class="mi">3</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s1">&#39;Rakamların toplamı </span><span class="si">{</span><span class="n">birinci_rakam</span> <span class="o">+</span> <span class="n">ikinci_rakam</span><span class="si">}</span><span class="s1"> eder.&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s1">&#39;Rakamların toplamı </span><span class="si">{</span><span class="n">birinci_rakam</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ikinci_rakam</span><span class="si">}</span><span class="s1"> eder.&#39;</span>
 <span class="go">&#39;Rakamların toplamı 8 eder.&#39;</span>
 </pre></div>
 </div>
-</dd>
-</dl>
-<p>Hadi sadece toplama işlemi yapan bir hesap makinesi yapalım.:</p>
+<p>Hadi sadece toplama işlemi yapan bir hesap makinesi yapalım:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="n">birinci_sayi</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">&#39;Birinci sayıyı girin: &#39;</span><span class="p">))</span>
 <span class="n">ikinci_sayi</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">&#39;İkinci sayıyı girin: &#39;</span><span class="p">))</span>
 
-<span class="nb">print</span><span class="p">(</span>
-        <span class="sa">f</span><span class="s1">&#39;Sayıların toplamı </span><span class="si">{</span><span class="n">birinci_sayi</span><span class="o">+</span><span class="n">ikinci_sayi</span><span class="si">}</span><span class="s1"> eder.&#39;</span>
-        <span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Sayıların toplamı </span><span class="si">{</span><span class="n">birinci_sayi</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ikinci_sayi</span><span class="si">}</span><span class="s1"> eder.&#39;</span><span class="p">)</span>
 </pre></div>
 </div>
-<p>Kullanıcının girdiği sayıları toplayan bir hesap makinesi yaptık. Az önce f-string’lerin içinde Python kodu yazabildiğimizi öğrenmiştik. Bu bilgimizi de kullanıp bu basit programı daha güncel hale getirelim.:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s1">&#39;Sayıların toplamı </span><span class="si">{</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Birinci sayıyı girin: &quot;</span><span class="p">))</span> <span class="o">+</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;İkinci sayıyı girin: &quot;</span><span class="p">))</span> <span class="si">}</span><span class="s1"> eder.&#39;</span>
+<p>Kullanıcının girdiği sayıları toplayan bir hesap makinesi yaptık. Az önce f-string’lerin içinde Python kodu yazabildiğimizi öğrenmiştik. Bu bilgimizi de kullanıp bu basit programı daha güncel hale getirelim:</p>
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s1">&#39;Sayıların toplamı </span><span class="si">{</span><span class="w"> </span><span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Birinci sayıyı girin: &quot;</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&quot;İkinci sayıyı girin: &quot;</span><span class="p">))</span><span class="w"> </span><span class="si">}</span><span class="s1"> eder.&#39;</span>
 <span class="go">Birinci sayıyı girin: 10</span>
 <span class="go">İkinci sayıyı girin: 7</span>
 <span class="go">&#39;Sayıların toplamı 17 eder.&#39;</span>
@@ -18432,6 +18431,107 @@ daha iyi anlamanıza yardımcı olacaktır.</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>f-string’in içinde Python kodu yazmak her zaman en iyi yol olmayabilir.</p>
+</div>
+</section>
+<section id="f-string-formatlama-ozellikleri">
+<h3>f-string Formatlama Özellikleri<a class="headerlink" href="#f-string-formatlama-ozellikleri" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<p>f-string ifadelerinde süslü parantezler (<code class="docutils literal notranslate"><span class="pre">{}</span></code>) yazılan ifadenin bir operatörüdür.
+f-string içerisinde süslü parantez yazabilmek için genel kaçış karakteri olan ters eğik çizgi (<code class="docutils literal notranslate"><span class="pre">\</span></code>) yerine <code class="docutils literal notranslate"><span class="pre">{</span></code> veya <code class="docutils literal notranslate"><span class="pre">}</span></code> parantezi 2 defa eklenir:</p>
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">fstring</span> <span class="o">=</span> <span class="s2">&quot;f-string&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">{{</span><span class="s2"> </span><span class="si">{</span><span class="n">fstring</span><span class="si">}</span><span class="s2">: f&#39;</span><span class="se">{{</span><span class="s2">ifade</span><span class="se">}}</span><span class="s2">&#39; şeklinde kullanılır. </span><span class="se">}}</span><span class="s2">&quot;</span>
+<span class="go">&quot;{ f-string: f&#39;{ifade}&#39; şeklinde kullanılır. }&quot;</span>
+</pre></div>
+</div>
+<p>Formatlanacak ifadeden sonra <code class="docutils literal notranslate"><span class="pre">=</span></code> işareti eklenerek değişken adı ile birlikte sahip olduğu değerin <code class="docutils literal notranslate"><span class="pre">repr</span></code> hali elde edilebilir. <code class="docutils literal notranslate"><span class="pre">print</span></code> ile debug edildiği durumlarda pratik bir şekilde kullanılabilir:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">kaynak</span> <span class="o">=</span> <span class="s2">&quot;Python İstihza&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">yıl</span> <span class="o">=</span> <span class="s2">&quot;2022&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">kaynak</span><span class="si">=}</span><span class="s2"> </span><span class="si">{</span><span class="n">yıl</span><span class="si">=}</span><span class="s2">&quot;</span>
+<span class="go">kaynak=&#39;Python İstihza&#39; yıl=&#39;2022&#39;</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">f-string</span></code> ile formatlama yapılırken yazılan ifadeden sonra eklenen <code class="docutils literal notranslate"><span class="pre">:</span></code>’dan sonra ek formatlama işlemleri gerçekleştirilebilir.</p>
+<p><code class="docutils literal notranslate"><span class="pre">string</span></code> metodlarında anlatılan <code class="docutils literal notranslate"><span class="pre">center</span></code>, <code class="docutils literal notranslate"><span class="pre">ljust</span></code>, <code class="docutils literal notranslate"><span class="pre">rjust</span></code>, <code class="docutils literal notranslate"><span class="pre">zfill</span></code> metodlarının f-string içerisinde <code class="docutils literal notranslate"><span class="pre">:</span></code> işaretinden sonra karakter uzunluğu yazılarak, belirtilen karakter alanında hizalama yapılabilir:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">istihza</span> <span class="o">=</span> <span class="s2">&quot;Python Istihza&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">istihza</span><span class="si">:</span><span class="s2">^30</span><span class="si">}</span><span class="s2">&quot;</span>   <span class="c1"># &quot;istihza&quot;.center(30)</span>
+<span class="go">&#39;        Python Istihza        &#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">istihza</span><span class="si">:</span><span class="s2">-^30</span><span class="si">}</span><span class="s2">&quot;</span>  <span class="c1"># &quot;istihza&quot;.center(30, &#39;-&#39;)</span>
+<span class="go">&#39;--------Python Istihza--------&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">istihza</span><span class="si">:</span><span class="s2">30</span><span class="si">}</span><span class="s2">&quot;</span>    <span class="c1"># &quot;istihza&quot;.ljust(30)</span>
+<span class="go">&#39;Python Istihza                &#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">istihza</span><span class="si">:</span><span class="s2">&gt;30</span><span class="si">}</span><span class="s2">&quot;</span>   <span class="c1"># &quot;istihza&quot;.just(30)</span>
+<span class="go">&#39;                Python Istihza&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">istihza</span><span class="si">:</span><span class="s2">&gt;030</span><span class="si">}</span><span class="s2">&quot;</span>  <span class="c1"># &quot;istihza&quot;.zfill(30)</span>
+<span class="go">&#39;0000000000000000Python Istihza&#39;</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Not</p>
+<p>Etkileşimli kabuk (interactive shell) içinde çıktıları elde etmek için print kullanımasına ihtiyaç yoktur.</p>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">f-string</span></code> ve <code class="docutils literal notranslate"><span class="pre">.format</span></code> için genel notasyon şu şekildedir:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[[dolgu_karakteri]hizalama][işaret][#][0][genişlik][grup_karakteri][.ondalık][veri_tıpı]
+
+dolgu_karakteri : &lt;her hangi bir karakter&gt;
+hizalama        : &quot;&lt;&quot; | &quot;&gt;&quot; | &quot;^&quot; | &quot;=&quot;
+işaret          : &quot;+&quot; | &quot;-&quot; | &quot; &quot; (yalnızca sayı tipi)
+genişlik        : pozitif sayı
+grup_karakteri  : &quot;_&quot; | &quot;,&quot; (yalnızca sayı tipi)
+ondalık         : pozitif sayı (yalnızca sayı tipi)
+veri_tıpı       : &quot;b&quot; | &quot;c&quot; | &quot;d&quot; | &quot;e&quot; | &quot;E&quot; | &quot;f&quot; | &quot;F&quot; | &quot;g&quot; | &quot;G&quot; | &quot;n&quot; | &quot;o&quot; | &quot;s&quot; | &quot;x&quot; | &quot;X&quot; | &quot;%&quot;
+</pre></div>
+</div>
+<p>Yukarıda verilen örneklerden birini kısaca açıklamak gerekirse:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>f&quot;{istihza:-^30}&quot;
+dolgu_karakteri : -
+hizalama        : ^
+genişlik        : 30
+</pre></div>
+</div>
+<p>Sayı formatlama örnekleri</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sayı</span> <span class="o">=</span> <span class="mi">123</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">&gt;6</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;   123&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">0&gt;+6</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;00+123&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">0=+6</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;+00123&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;Binary: </span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">b</span><span class="si">}</span><span class="s2"> | Octal: </span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">o</span><span class="si">}</span><span class="s2"> | Hexadecimal: </span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">x</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;Binary: 1111011 | Octal: 173 | Hexadecimal: 7b&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;Binary: </span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">#b</span><span class="si">}</span><span class="s2"> | Octal: </span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">#o</span><span class="si">}</span><span class="s2"> | Hexadecimal: </span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">#x</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;Binary: 0b1111011 | Octal: 0o173 | Hexadecimal: 0x7b&#39;</span>
+
+<span class="gp">&gt;&gt;&gt; </span><span class="n">ondalık</span> <span class="o">=</span> <span class="mf">0.123</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">ondalık</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">&quot;</span>  <span class="c1"># f | F ondalık formatlama</span>
+<span class="go">&#39;0.12&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">ondalık</span><span class="si">:</span><span class="s2">.5f</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;0.12300&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">ondalık</span><span class="si">:</span><span class="s2">.5g</span><span class="si">}</span><span class="s2">&quot;</span>  <span class="c1"># g | G fazla sıfırlar dahil edilmez</span>
+<span class="go">&#39;0.123&#39;</span>
+
+<span class="gp">&gt;&gt;&gt; </span><span class="n">sayı</span> <span class="o">=</span> <span class="mi">123456</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">_</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;123_456&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">-^15_</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;----123_456----&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">sayı</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="go">&#39;123,456&#39;</span>
+
+<span class="gp">&gt;&gt;&gt; </span><span class="n">işlem</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">/</span> <span class="mi">12</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">işlem</span><span class="si">:</span><span class="s2">.2%</span><span class="si">}</span><span class="s2">&quot;</span>  <span class="c1"># Sonucun 100 ile çarpılmış halini yüzde olarak çıktı verir</span>
+<span class="go">&#39;8.33%&#39;</span>
+</pre></div>
+</div>
+<p>Formatlama için kullanılan operatörler değişken ile kullanılması durumunda değişkenlerin <code class="docutils literal notranslate"><span class="pre">{}</span></code> içine yazılması gerekmektedir.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">selam</span> <span class="o">=</span> <span class="s2">&quot;Hello, World!&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">hizalama</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;Sol&quot;</span><span class="p">:</span> <span class="s2">&quot;&lt;&quot;</span><span class="p">,</span> <span class="s2">&quot;Orta&quot;</span><span class="p">:</span> <span class="s2">&quot;^&quot;</span><span class="p">,</span> <span class="s2">&quot;Sağ&quot;</span><span class="p">:</span> <span class="s2">&quot;&gt;&quot;</span><span class="p">}</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">genişlik</span> <span class="o">=</span> <span class="mi">25</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">hiza</span><span class="p">,</span> <span class="n">operatör</span> <span class="ow">in</span> <span class="n">hizalama</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">hiza</span><span class="si">:</span><span class="s2">&gt;5</span><span class="si">}</span><span class="s2">: &#39;</span><span class="si">{</span><span class="n">selam</span><span class="si">:{</span><span class="n">operatör</span><span class="si">}{</span><span class="n">genişlik</span><span class="si">}}</span><span class="s2">&#39;&quot;</span><span class="p">)</span>
+<span class="gp">...</span>
+<span class="go"> Sol: &#39;Hello, World!            &#39;</span>
+<span class="go">Orta: &#39;      Hello, World!      &#39;</span>
+<span class="go"> Sağ: &#39;            Hello, World!&#39;</span>
+</pre></div>
 </div>
 </section>
 </section>
@@ -18547,13 +18647,13 @@ biliyorsunuz:</p>
 </pre></div>
 </div>
 <p>Bu kodları çalıştırdığımızda da şöyle bir çıktı alıyoruz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Ali adlı öğenin veri tipi: &lt;class &#39;str&#39;&gt;
-Veli adlı öğenin veri tipi: &lt;class &#39;str&#39;&gt;
-[&#39;Ayşe&#39;, &#39;Nazan&#39;, &#39;Zeynep&#39;] adlı öğenin veri tipi: &lt;class &#39;list&#39;&gt;
-34 adlı öğenin veri tipi: &lt;class &#39;int&#39;&gt;
-65 adlı öğenin veri tipi: &lt;class &#39;int&#39;&gt;
-33 adlı öğenin veri tipi: &lt;class &#39;int&#39;&gt;
-5.6 adlı öğenin veri tipi: &lt;class &#39;float&#39;&gt;
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Ali adlı öğenin veri tipi: &lt;class &#39;str&#39;&gt;</span>
+<span class="go">Veli adlı öğenin veri tipi: &lt;class &#39;str&#39;&gt;</span>
+<span class="go">[&#39;Ayşe&#39;, &#39;Nazan&#39;, &#39;Zeynep&#39;] adlı öğenin veri tipi: &lt;class &#39;list&#39;&gt;</span>
+<span class="go">34 adlı öğenin veri tipi: &lt;class &#39;int&#39;&gt;</span>
+<span class="go">65 adlı öğenin veri tipi: &lt;class &#39;int&#39;&gt;</span>
+<span class="go">33 adlı öğenin veri tipi: &lt;class &#39;int&#39;&gt;</span>
+<span class="go">5.6 adlı öğenin veri tipi: &lt;class &#39;float&#39;&gt;</span>
 </pre></div>
 </div>
 <p>Bu kodlar bize şunu gösteriyor: Farklı öğeleri bir araya getirip bunları köşeli
@@ -21943,7 +22043,7 @@ sistemi kullanarak, çok büyük sayıları çok az yer kullanarak gösterebilir
 <span class="go">0 0 0</span>
 <span class="go">(...)</span>
 <span class="go">255 11111111 ff</span>
-<span class="go">&gt;&gt;&gt;</span>
+<span class="gp">&gt;&gt;&gt;</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, onlu sistemde <cite>255</cite> şeklinde, ikili sistemde ise <cite>11111111</cite>
@@ -22091,8 +22191,8 @@ uygulanması ile eşdeğerdir. Yani:</p>
 metodunu doğrudan sayılar üzerine uygulayamıyoruz. Yani:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="mf">10.</span><span class="n">bit_length</span><span class="p">()</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="mf">10.</span><span class="n">bit_length</span><span class="p">()</span>
-                <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="mf">10.</span><span class="n">bit_length</span><span class="p">()</span>
+<span class="w">                </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">invalid syntax</span>
 </pre></div>
 </div>
@@ -22925,11 +23025,10 @@ değil de en başına eklemek istersek ne yapacağız?</p>
 </div>
 <p>Bu kodları bir dosyaya kaydedip çalıştırdığımızda Python bize şu hatayı
 verecektir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>istihza@netbook:~/Desktop$ python3 deneme.py
-Traceback (most recent call last):
-  File &quot;deneme.py&quot;, line 4, in &lt;module&gt;
-    f.write(&quot;Sedat Köz\t: 0322 234 45 45\n&quot;+veri)
-io.UnsupportedOperation: not writable
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gt">Traceback (most recent call last):</span>
+  File <span class="nb">&quot;deneme.py&quot;</span>, line <span class="m">4</span>, in <span class="n">&lt;module&gt;</span>
+<span class="w">    </span><span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">&quot;Sedat Köz</span><span class="se">\t</span><span class="s2">: 0322 234 45 45</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">+</span><span class="n">veri</span><span class="p">)</span>
+<span class="gr">io.UnsupportedOperation</span>: <span class="n">not writable</span>
 </pre></div>
 </div>
 <p>Bu hatayı almamızın sebebi dosyayı ‘okuma’ kipinde açmış olmamız. Çünkü bir
@@ -22939,11 +23038,10 @@ yetkisine sahip olduğu için, Python bize yukarıdaki hata mesajını verecek,
 dosyanın ‘yazılamaz’ olduğundan şikayet edecektir.</p>
 <p>Peki dosyayı <cite>“w”</cite> karakteri yardımıyla yazma kipinde açarsak ne olur? O zaman
 da şu meş’um hatayı alırız:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>istihza@netbook:~/Desktop$ python3 deneme.py
-Traceback (most recent call last):
-  File &quot;deneme.py&quot;, line 2, in &lt;module&gt;
-    veri = f.read()
-io.UnsupportedOperation: not readable
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gt">Traceback (most recent call last):</span>
+  File <span class="nb">&quot;deneme.py&quot;</span>, line <span class="m">2</span>, in <span class="n">&lt;module&gt;</span>
+<span class="w">    </span><span class="n">veri</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+<span class="gr">io.UnsupportedOperation</span>: <span class="n">not readable</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, bu kez de dosyanın okunamadığına ilişkin bir hata alıyoruz.
@@ -23562,9 +23660,9 @@ açmaya çalışsaydık şöyle bir hata alacaktık:</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
   File <span class="nb">&quot;C:\Python33\lib\encodings\cp1254.py&quot;</span>, line <span class="m">23</span>, in <span class="n">decode</span>
-    <span class="k">return</span> <span class="n">codecs</span><span class="o">.</span><span class="n">charmap_decode</span><span class="p">(</span><span class="nb">input</span><span class="p">,</span><span class="bp">self</span><span class="o">.</span><span class="n">errors</span><span class="p">,</span><span class="n">decoding_table</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+<span class="w">    </span><span class="k">return</span> <span class="n">codecs</span><span class="o">.</span><span class="n">charmap_decode</span><span class="p">(</span><span class="nb">input</span><span class="p">,</span><span class="bp">self</span><span class="o">.</span><span class="n">errors</span><span class="p">,</span><span class="n">decoding_table</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
 <span class="gr">UnicodeDecodeError</span>: <span class="n">&#39;charmap&#39; codec can&#39;t decode byte 0x9d in position 527: char</span>
-<span class="go">acter maps to &lt;undefined&gt;</span>
+<span class="x">acter maps to &lt;undefined&gt;</span>
 </pre></div>
 </div>
 <p>Python’ın bu dosyanın bir ikili dosya olduğu konusunda bilgilendirerek, dosyanın
@@ -23722,12 +23820,12 @@ daha kolay anlamanızı sağlayacak yardımcı belgelerden de yardım alabilirsi
 </div></blockquote>
 <p>Yukarıda verdiğimiz adreslerdeki bilgilere göre bir <cite>JPEG</cite> dosyasının en başında
 şu veriler bulunur:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>FF  D8      FF      E0      ?   ?   4A      46      49      46      00
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>FF  D8      FF      E0      ?   ?   4A      46      49      46      00
 </pre></div>
 </div>
 <p>Ancak eğer ilgili <cite>JPEG</cite> dosyası bir CANON fotograf makinesi ile oluşturulmuşsa
 bu veri dizisi şöyle de olabilir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>FF  D8      FF      E0      ?   ?   45  78  69  66  00
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>FF  D8      FF      E0      ?   ?   45  78  69  66  00
 </pre></div>
 </div>
 <p>Burada soru işareti ile gösterdiğimiz kısım, yani dosyanın <cite>5.</cite> ve <cite>6.</cite> baytları
@@ -23737,7 +23835,7 @@ bakmamız, sonraki iki baytı atlamamız ve bunlardan sonra gelen beş baytı ko
 etmemiz yeterli olacaktır.</p>
 <p>Yukarıda gördükleriniz birer on altılı (<em>hex</em>) sayıdır. Bunlar onlu düzende
 sırasıyla şu sayılara karşılık gelir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>255 216 255 224 ? ? 74 70 73 70 0
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>255 216 255 224 ? ? 74 70 73 70 0
 255 216 255 224 ? ? 45 78 69 66 0 #canon
 </pre></div>
 </div>
@@ -23902,7 +24000,7 @@ ulaşabilirsiniz.</p>
 <p>Bir dosyanın <cite>GIF</cite> olup olmadığına karar verebilmek için ilk <cite>3</cite> baytını
 okumanız yeterli olacaktır. Standart bir <cite>GIF</cite> dosyasının ilk üç baytı ‘G’, ‘I’
 ve ‘F’ karakterlerinden oluşur. Dosyanın sonraki <cite>3</cite> baytı ise <cite>GIF</cite>’in sürüm
-numarasını verir. 21.01.2022 itibariyle <cite>GIF</cite> standardının şu sürümleri
+numarasını verir. 10.06.2023 itibariyle <cite>GIF</cite> standardının şu sürümleri
 bulunmaktadır:</p>
 <blockquote>
 <div><ol class="arabic simple">
@@ -24064,9 +24162,9 @@ sayısı ile birlikte toplam 2 ** 8 = 256 farklı sinyal gönderebiliriz:</p>
 <span class="go">00000010</span>
 <span class="go">00000011</span>
 <span class="go">00000100</span>
-<span class="gp">...</span>
-<span class="gp">...</span>
-<span class="gp">...</span>
+<span class="go">...</span>
+<span class="go">...</span>
+<span class="go">...</span>
 <span class="go">11111001</span>
 <span class="go">11111010</span>
 <span class="go">11111011</span>
@@ -25450,9 +25548,9 @@ kodlayamayız:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="s2">&quot;Ç&quot;</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="s2">&quot;ascii&quot;</span><span class="p">)</span>
 
 <span class="gt">Traceback (most recent call last):</span>
-    <span class="n">File</span> <span class="s2">&quot;&lt;stdin&gt;&quot;</span><span class="p">,</span> <span class="n">line</span> <span class="mi">1</span><span class="p">,</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="w">    </span><span class="n">File</span> <span class="s2">&quot;&lt;stdin&gt;&quot;</span><span class="p">,</span> <span class="n">line</span> <span class="mi">1</span><span class="p">,</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
 <span class="gr">UnicodeEncodeError</span>: <span class="n">&#39;ascii&#39; codec can&#39;t encode character &#39;\xc7&#39; in position</span>
-<span class="go">0: ordinal not in range(128)</span>
+<span class="x">0: ordinal not in range(128)</span>
 </pre></div>
 </div>
 <p>Tıpkı hata mesajında da söylendiği gibi:</p>
@@ -25841,12 +25939,15 @@ eşleştirilecektir. Bununla ilgili şöyle bir çalışma yapabiliriz:</p>
 </pre></div>
 </div>
 <p>Bu programı çalıştırdığımızda şuna benzer bir çıktı alırız:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>&#39;İ&#39; karakteri UTF-8 ile b&#39;\xc4\xb0&#39; olarak ve 304 sayısıyla temsil edilir
-&#39;İ&#39; karakteri cp1254 ile b&#39;\xdd&#39; olarak ve 304 sayısıyla temsil edilir.
-&#39;İ&#39; karakteri latin-1 ile temsil edilemez!
-&#39;İ&#39; karakteri ASCII ile temsil edilemez!
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="o">..</span> <span class="n">code</span><span class="o">-</span><span class="n">block</span><span class="p">::</span> <span class="n">pycon</span>
 </pre></div>
 </div>
+<blockquote>
+<div><p>‘İ’ karakteri UTF-8 ile b’xc4xb0’ olarak ve 304 sayısıyla temsil edilir
+‘İ’ karakteri cp1254 ile b’xdd’ olarak ve 304 sayısıyla temsil edilir.
+‘İ’ karakteri latin-1 ile temsil edilemez!
+‘İ’ karakteri ASCII ile temsil edilemez!</p>
+</div></blockquote>
 <p>Bu ufak programı kullanarak hangi karakterin hangi kod çözücü ile nasıl temsil
 edildiğini (veya temsil edilip edilemediğini) görebilirsiniz.</p>
 </section>
@@ -25910,7 +26011,7 @@ parametresinden yararlanacağız. Bu parametre dört farklı değer alabilir:</p
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
 <span class="gr">UnicodeEncodeError</span>: <span class="n">&#39;ascii&#39; codec can&#39;t encode character &#39;\xfc&#39; in</span>
-<span class="go">position 4: ordinal not in range(128)</span>
+<span class="x">position 4: ordinal not in range(128)</span>
 </pre></div>
 </div>
 <p>‘strict’ zaten öntanımlı değerdir. Dolayısıyla eğer <cite>errors</cite> parametresine
@@ -25922,7 +26023,7 @@ karşılaşıldığında hata verecektir:</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
 <span class="gr">UnicodeEncodeError</span>: <span class="n">&#39;ascii&#39; codec can&#39;t encode character &#39;\xfc&#39; in</span>
-<span class="go">position 4: ordinal not in range(128)</span>
+<span class="x">position 4: ordinal not in range(128)</span>
 </pre></div>
 </div>
 <p>Gelelim öteki değerlerin ne yaptığına:</p>
@@ -25999,9 +26100,9 @@ okuma esnasında şuna benzer bir hata alırsınız:</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
   File <span class="nb">&quot;C:\Python33\lib\codecs.py&quot;</span>, line <span class="m">300</span>, in <span class="n">decode</span>
-    <span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">consumed</span><span class="p">)</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_buffer_decode</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">errors</span><span class="p">,</span> <span class="n">final</span><span class="p">)</span>
+<span class="w">    </span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">consumed</span><span class="p">)</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_buffer_decode</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">errors</span><span class="p">,</span> <span class="n">final</span><span class="p">)</span>
 <span class="gr">UnicodeDecodeError</span>: <span class="n">&#39;utf-8&#39; codec can&#39;t decode byte 0xde in position 79: invalid</span>
-<span class="go"> continuation byte</span>
+<span class="x"> continuation byte</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, dosyamız bizim kullanmaya çalıştığımız kod çözücüden (UTF-8)
@@ -26620,7 +26721,7 @@ kodlayalım:</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
 <span class="gr">UnicodeEncodeError</span>: <span class="n">&#39;ascii&#39; codec can&#39;t encode character &#39;\u0130&#39; in position 0:</span>
-<span class="go"> ordinal not in range(128)</span>
+<span class="x"> ordinal not in range(128)</span>
 </pre></div>
 </div>
 <p>İşte bu kodlama işlemini tersine çevirebilmek, yani baytları belli bir kodlama
@@ -26649,7 +26750,7 @@ görebilirsiniz.</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
 <span class="gr">UnicodeDecodeError</span>: <span class="n">&#39;ascii&#39; codec can&#39;t decode byte 0xc4 in position 0: ordinal</span>
-<span class="go">not in range(128)</span>
+<span class="x">not in range(128)</span>
 </pre></div>
 </div>
 <p>Elbette, bu karakter 128’den büyük bir sayıya karşılık geldiği için ASCII
@@ -26998,7 +27099,7 @@ alacak olursak şöyle bir sorgu hata verecektir:</p>
 
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;deneme.py&quot;</span>, line <span class="m">14</span>, in <span class="n">&lt;module&gt;</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">çeviri_tablosu</span><span class="p">[</span><span class="s2">&quot;Z&quot;</span><span class="p">])</span>
+<span class="w">    </span><span class="nb">print</span><span class="p">(</span><span class="n">çeviri_tablosu</span><span class="p">[</span><span class="s2">&quot;Z&quot;</span><span class="p">])</span>
 <span class="gr">KeyError</span>: <span class="n">&#39;Z&#39;</span>
 </pre></div>
 </div>
@@ -27212,6 +27313,10 @@ için sözlüklere dair öğrenmemiz gereken başka şeyler de var.</p>
 <p>Sözlüklerin öteki veri tiplerinden önemli bir farkı, sözlük içinde yer
 alan öğelerin herhangi bir sıralama mantığına sahip olmamasıdır. Yani sözlükteki
 öğeler açısından ‘sıra’ diye bir kavram yoktur.</p>
+<div class="admonition note">
+<p class="admonition-title">Not</p>
+<p>Python3.7’dan başlayarak sözlükler içerdikleri öğelerin eklenme sırasını korumaktadır. Python’un 3.7’den yüksek bir versiyonunda oluşturduğunuz sözlükleri ekrana yazdırmayı denerseniz sözlüğü oluştururken elemanların içinde bulunduğu sıranın korunduğunu siz de görebilirsiniz. Ancak sözlüklerin elemanlarına listeler gibi bir sıra ile (<code class="docutils literal notranslate"><span class="pre">liste[sıra]</span></code> gibi) erişilemez. Ayrıntılı bilgi için <a class="reference external" href="https://stackoverflow.com/questions/39980323/are-dictionaries-ordered-in-python-3-6">buraya</a> bakabilirsiniz.</p>
+</div>
 <p>Örneğin bir liste, demet veya karakter dizisi içindeki öğelere; bu öğelerin o
 liste, demet veya karakter dizisi içindeki sıralarına göre erişebilirsiniz:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">liste</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;Ahmet&quot;</span><span class="p">,</span> <span class="s2">&quot;Mehmet&quot;</span><span class="p">,</span> <span class="s2">&quot;Zeynep&quot;</span><span class="p">]</span>
@@ -27244,6 +27349,11 @@ liste, demet veya karakter dizisi içindeki sıralarına göre erişebilirsiniz:
 
 <span class="go">{&#39;a&#39;: &#39;0&#39;, &#39;c&#39;: &#39;2&#39;, &#39;b&#39;: &#39;1&#39;}</span>
 </pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Not</p>
+<p>Yukarıda da dediğimiz gibi, Python3.7+ versiyonlarında buradaki örneğin aksine
+elemanlar her zaman onları sözlüğe eklediğiniz sırada ekrana yazılacaktır.</p>
 </div>
 <p>Bu çıktıyı iyi inceleyin. Göreceğiniz gibi, çıktıda görünen öğeler bizim sözlüğü
 tanımladığımız sıradaki gibi değil. Biz sözlüğü ‘a’, ‘b’ ve ‘c’ şeklinde
@@ -27459,7 +27569,7 @@ listeler oluşturabiliyorduk. Aynı şey sözlükler için de geçerlidir. Tıpk
 üreteçlerinde olduğu gibi, sözlük üreteçleri sayesinde tek satırda ve hızlı bir
 şekilde sözlükler üretebiliriz.</p>
 <p>Örneğin elimizde, Türkçe alfabedeki harfleri içeren <cite>harfler</cite> adlı şöyle bir
-liste olduğunu düşünün:</p>
+karakter dizisi olduğunu düşünün:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">harfler</span> <span class="o">=</span> <span class="s1">&#39;abcçdefgğhıijklmnoöprsştuüvyz&#39;</span>
 </pre></div>
 </div>
@@ -29851,7 +29961,7 @@ belirlerken de aynı şeye dikkat etmeliyiz.</p>
 </pre></div>
 </div>
 <p>Bu kodları bir dosyaya kaydedip çalıştırdığımızda şöyle bir çıktı alırız:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>deneme.txt adlı dosya /home/istihza/Desktop adlı dizin içine kopyalandı!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">deneme.txt adlı dosya /home/istihza/Desktop adlı dizin içine kopyalandı!</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, <cite>“deneme.txt”</cite> ve <cite>“/home/istihza/Desktop”</cite> değerleri, <cite>çıktı</cite>
@@ -29986,7 +30096,7 @@ fonksiyonu şu şekilde çağırabiliriz:</p>
 </pre></div>
 </div>
 <p>Eğer <code class="docutils literal notranslate"><span class="pre">kur()</span></code> fonksiyonunu böyle çağırırsak bize şu çıktıyı verecektir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Program /usr/bin/ dizinine kuruldu!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Program /usr/bin/ dizinine kuruldu!</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, <code class="docutils literal notranslate"><span class="pre">kur()</span></code> fonksiyonunun <cite>kurulum_dizini</cite> adlı bir parametresi
@@ -30000,7 +30110,7 @@ fonksiyonunu şöyle çağırmalıyız:</p>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">kur()</span></code> fonksiyonunu yukarıdaki gibi çağırdığımızda Python bize şöyle bir
 çıktı verir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Program C:\Users\firat dizinine kuruldu!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Program C:\Users\firat dizinine kuruldu!</span>
 </pre></div>
 </div>
 <p>Bu örnek size, varsayılan değerli parametreler belirlemenin ne kadar faydalı
@@ -30336,7 +30446,7 @@ ekrana basmak olmasını istemeyebilirsiniz.</p>
 isim bilgisini başka bir karakter dizisi içinde kullanmak isteyebilirsiniz.
 Diyelim ki amacınız <code class="docutils literal notranslate"><span class="pre">ismin_ne()</span></code> fonksiyonuyla aldığınız ismi şu karakter
 dizisi içine aşağıdaki şekilde yerleştirmek:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Merhaba Fırat. Nasılsın?
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Merhaba Fırat. Nasılsın?
 </pre></div>
 </div>
 <p>Bildiğimiz yöntemi kullanarak bu amacımızı gerçekleştirmeye çalışalım:</p>
@@ -30344,9 +30454,9 @@ dizisi içine aşağıdaki şekilde yerleştirmek:</p>
 </pre></div>
 </div>
 <p>Buradan şöyle bir çıktı alıyoruz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>ismin ne? Fırat
-Fırat
-Merhaba None. Nasılsın?
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">ismin ne? Fırat</span>
+<span class="go">Fırat</span>
+<span class="go">Merhaba None. Nasılsın?</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, istediğimiz şeyi elde edemiyoruz. Çünkü dediğimiz gibi,
@@ -30359,9 +30469,9 @@ fonksiyonu şu şekilde çağırarak bunu daha net görebilirsiniz:</p>
 </pre></div>
 </div>
 <p>Buradan şu çıktıyı alıyoruz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>ismin ne? Fırat
-Fırat
-None
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">ismin ne? Fırat</span>
+<span class="go">Fırat</span>
+<span class="go">None</span>
 </pre></div>
 </div>
 <p>Bu çıktının ne anlama geldiğini birazdan açıklayacağız. Ama öncelikle başka bir
@@ -30414,10 +30524,13 @@ döndürürsek işler değişir:</p>
 </pre></div>
 </div>
 <p>Bu kodları çalıştırdığımızda şu çıktıyı alıyoruz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>ismin ne? Fırat
-Merhaba Fırat. Nasılsın?
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="o">..</span> <span class="n">code</span><span class="o">-</span><span class="n">block</span><span class="p">::</span> <span class="n">pycon</span>
 </pre></div>
 </div>
+<blockquote>
+<div><p>ismin ne? Fırat
+Merhaba Fırat. Nasılsın?</p>
+</div></blockquote>
 <p>Gördüğünüz gibi, istediğimiz çıktıyı rahatlıkla elde ettik. <code class="docutils literal notranslate"><span class="pre">ismin_ne()</span></code> adlı
 fonksiyondan <cite>isim</cite> değerini döndürmüş olmamız sayesinde bu değerle istediğimiz
 işlemi gerçekleştirebiliyoruz. Yani bu değeri sadece ekrana basmakla
@@ -31341,7 +31454,7 @@ mesajı gösterir:</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
 <span class="gr">UnicodeEncodeError</span>: <span class="n">&#39;ascii&#39; codec can&#39;t encode character &#39;\u015f&#39; in position 0:</span>
-<span class="go"> ordinal not in range(128)</span>
+<span class="x"> ordinal not in range(128)</span>
 </pre></div>
 </div>
 <p>… veya:</p>
@@ -31350,9 +31463,9 @@ mesajı gösterir:</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
   File <span class="nb">&quot;C:\Python33\lib\encodings\cp857.py&quot;</span>, line <span class="m">12</span>, in <span class="n">encode</span>
-    <span class="k">return</span> <span class="n">codecs</span><span class="o">.</span><span class="n">charmap_encode</span><span class="p">(</span><span class="nb">input</span><span class="p">,</span><span class="n">errors</span><span class="p">,</span><span class="n">encoding_map</span><span class="p">)</span>
+<span class="w">    </span><span class="k">return</span> <span class="n">codecs</span><span class="o">.</span><span class="n">charmap_encode</span><span class="p">(</span><span class="nb">input</span><span class="p">,</span><span class="n">errors</span><span class="p">,</span><span class="n">encoding_map</span><span class="p">)</span>
 <span class="gr">UnicodeEncodeError</span>: <span class="n">&#39;charmap&#39; codec can&#39;t encode character &#39;\u20ac&#39; in position</span>
-<span class="go">0: character maps to &lt;undefined&gt;</span>
+<span class="x">0: character maps to &lt;undefined&gt;</span>
 </pre></div>
 </div>
 <p>‘ş’ harfi ‘ASCII’ karakter kümesinde; ‘€’ işareti ise ‘CP857’ adlı karakter
@@ -31493,7 +31606,7 @@ dönüştürebiliriz:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">s</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;elma&#39;</span><span class="p">:</span> <span class="mi">44</span><span class="p">,</span> <span class="s1">&#39;armut&#39;</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">&#39;erik&#39;</span><span class="p">:</span> <span class="mi">100</span><span class="p">}</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">list</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
 
-<span class="go">[&#39;armut&#39;, &#39;erik&#39;, &#39;elma&#39;]</span>
+<span class="go">[&#39;elma&#39;, &#39;armut&#39;, &#39;erik&#39;]</span>
 </pre></div>
 </div>
 <p>Bir sözlük listeye dönüştürülürken, elbette sözlüğün anahtarları dikkate
@@ -31501,7 +31614,7 @@ alınacaktır. Eğer siz sözlüğün anahtarlarından değil de değerlerinde b
 oluşturmak isterseniz şöyle bir kod yazabilirsiniz:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">list</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">values</span><span class="p">())</span>
 
-<span class="go">[10, 100, 44]</span>
+<span class="go">[44, 10, 100]</span>
 </pre></div>
 </div>
 </section>
@@ -31666,7 +31779,7 @@ olduğunu varsayalım:</p>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
 <span class="gr">UnicodeDecodeError</span>: <span class="n">&#39;ascii&#39; codec can&#39;t decode byte 0xc4 in position 3: ordinal</span>
-<span class="go">not in range(128)</span>
+<span class="x">not in range(128)</span>
 </pre></div>
 </div>
 <p>ASCII adlı kod çözücü, <code class="docutils literal notranslate"><span class="pre">b'kadın'</span></code> içindeki baytlardan birini tanıyamadığı için
@@ -31712,7 +31825,7 @@ vererek de sözlük üretebiliriz:</p>
 nesneler çağrılabilir özelliktedir. Mesela fonksiyonlar çağrılabilir
 nesnelerdir. Değişkenler ise çağrılabilir nesneler değildir.</p>
 <p>Birkaç örnek verelim bununla ilgili:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">callable</span><span class="p">(</span><span class="nb">open</span><span class="p">)</span>
+<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">callable</span><span class="p">(</span><span class="nb">open</span><span class="p">)</span>
 
 <span class="go">True</span>
 </pre></div>
@@ -31721,7 +31834,7 @@ nesnelerdir. Değişkenler ise çağrılabilir nesneler değildir.</p>
 <code class="docutils literal notranslate"><span class="pre">callable()</span></code> fonksiyonu <cite>True</cite> çıktısı veriyor.</p>
 <p>Bir de şuna bakalım:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">sys</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">callable</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">version</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">callable</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">version</span><span class="p">)</span>
 
 <span class="go">False</span>
 </pre></div>
@@ -31820,9 +31933,11 @@ ifadeler verilebilir.</p>
 <p>Birkaç örnek verelim:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">eval</span><span class="p">(</span><span class="s1">&#39;a = 5&#39;</span><span class="p">)</span>
 
+<span class="gt">Traceback (most recent call last):</span>
+  File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
   File <span class="nb">&quot;&lt;string&gt;&quot;</span>, line <span class="m">1</span>
-    <span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
-      <span class="p p-Marker">^</span>
+<span class="w">    </span><span class="n">a</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="w">      </span><span class="pm">^</span>
 <span class="gr">SyntaxError</span>: <span class="n">invalid syntax</span>
 </pre></div>
 </div>
@@ -31881,8 +31996,8 @@ görmek için <code class="docutils literal notranslate"><span class="pre">globa
 </pre></div>
 </div>
 <p>Bu fonksiyonu çalıştırdığımızda şuna benzer bir çıktı alırız:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>{&#39;__doc__&#39;: None, &#39;__loader__&#39;: &lt;class &#39;_frozen_importlib.BuiltinImporter&#39;&gt;,
-&#39;__name__&#39;: &#39;__main__&#39;, &#39;__package__&#39;: None, &#39;__builtins__&#39;: &lt;module &#39;builtins&#39;&gt;}
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">{&#39;__doc__&#39;: None, &#39;__loader__&#39;: &lt;class &#39;_frozen_importlib.BuiltinImporter&#39;&gt;,</span>
+<span class="go">&#39;__name__&#39;: &#39;__main__&#39;, &#39;__package__&#39;: None, &#39;__builtins__&#39;: &lt;module &#39;builtins&#39;&gt;}</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi, elimizdeki şey gerçekten de bir sözlük. Dolayısıyla bir sözlük
@@ -33956,7 +34071,7 @@ yapılar yardımıyla rahatlıkla yazabilirsiniz. Ama isterseniz aynı işi
 özyinelemeli fonksiyonlar yardımıyla da yapabilirsiniz.</p>
 <p>Şimdi şu kodlara dikkatlice bakın:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">azalt</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
-    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">s</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
@@ -34250,7 +34365,7 @@ yerde kullanamayız. Mesela yukarıdaki fonksiyonu aşağıdaki gibi kullanamay�
         <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
 
 <span class="n">kelime</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s1">&#39;kelime girin: &#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Girdiğiniz kelimenin tersi: </span><span class="si">{}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">kelime</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Girdiğiniz kelimenin tersi: </span><span class="si">{}</span><span class="s1">&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">ters_çevir</span><span class="p">(</span><span class="n">kelime</span><span class="p">)))</span>
 </pre></div>
 </div>
 <p>Fonksiyonumuzun daha kullanışlı olabilmesi için kodlarımızı şöyle yazabiliriz:</p>
@@ -34900,7 +35015,7 @@ kenini de bir arttırıp değer olarak döndürüyoruz. Şimdi kodumuzu çalış
 <span class="go">&lt;class &#39;function&#39;&gt;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">s</span>
 <span class="go">&lt;function sayıcı.&lt;locals&gt;.say at 0x000001FD2213ED38&gt;</span>
-<span class="go">&gt;&gt;&gt;</span>
+<span class="gp">&gt;&gt;&gt;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">s</span><span class="p">()</span>
 <span class="go">1</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">s</span><span class="p">()</span>
@@ -34936,7 +35051,7 @@ ve bu tanımın aynı <code class="docutils literal notranslate"><span class="pr
 <span class="go">3</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">s</span><span class="p">()</span>
 <span class="go">4</span>
-<span class="go">&gt;&gt;&gt;</span>
+<span class="gp">&gt;&gt;&gt;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">s2</span> <span class="o">=</span> <span class="n">sayıcı</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">s2</span><span class="p">()</span>
 <span class="go">1</span>
@@ -35250,7 +35365,7 @@ verir ve sağındaki değişkeni geriye döndürür. Herhangi bir değer verilme
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">next</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;pyshell#5&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
-    <span class="nb">next</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+<span class="w">    </span><span class="nb">next</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
 <span class="gr">StopIteration</span>
 </pre></div>
 </div>
@@ -35303,14 +35418,14 @@ hatası yükseltmektedir.</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">dönüş</span> <span class="o">=</span> <span class="n">hata</span><span class="p">()</span>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;pyshell#8&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
-    <span class="n">dönüş</span> <span class="o">=</span> <span class="n">hata</span><span class="p">()</span>
+<span class="w">    </span><span class="n">dönüş</span> <span class="o">=</span> <span class="n">hata</span><span class="p">()</span>
   File <span class="nb">&quot;&lt;pyshell#7&gt;&quot;</span>, line <span class="m">2</span>, in <span class="n">hata</span>
-    <span class="k">raise</span> <span class="ne">Exception</span>
+<span class="w">    </span><span class="k">raise</span> <span class="ne">Exception</span>
 <span class="gr">Exception</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">dönüş</span>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;pyshell#9&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
-    <span class="n">dönüş</span>
+<span class="w">    </span><span class="n">dönüş</span>
 <span class="gr">NameError</span>: <span class="n">name &#39;dönüş&#39; is not defined</span>
 </pre></div>
 </div>
@@ -35375,7 +35490,7 @@ Leonardo Fibonacci’den adını alır. 0, 1, 1 (0+1), 2 (1+1), 3 (1+2), 5 (2+3)
 <span class="go">55</span>
 <span class="go">89</span>
 <span class="go">144</span>
-<span class="gp">...</span>
+<span class="go">...</span>
 </pre></div>
 </div>
 <div class="admonition note">
@@ -35451,10 +35566,10 @@ fonksiyonlar oluşturmak da dahildir.</p>
 </pre></div>
 </div>
 <p>Kodun çıktısı:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Merhaba Dünya!
-Merhaba Dünya!
-Merhaba Dünya!
-Merhaba Dünya!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Merhaba Dünya!</span>
+<span class="go">Merhaba Dünya!</span>
+<span class="go">Merhaba Dünya!</span>
+<span class="go">Merhaba Dünya!</span>
 </pre></div>
 </div>
 </section>
@@ -35581,7 +35696,7 @@ Sonuçta üreteçlerin yinelenmesi bir defa bittikten sonra bir daha kullanamay�
 <span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">üreteç</span><span class="p">:</span>
 <span class="go">        print(i)</span>
 
-<span class="go">&gt;&gt;&gt;</span>
+<span class="gp">&gt;&gt;&gt;</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi <code class="docutils literal notranslate"><span class="pre">üreteç</span></code> değişkenimizi bir defa <code class="docutils literal notranslate"><span class="pre">for</span></code> döngüsü ile kullandığımızda
@@ -35970,12 +36085,12 @@ komutla <code class="docutils literal notranslate"><span class="pre">os</span></
 Python programı gibi çalıştırabilirsiniz.</p>
 <p>Eğer bu programı Windows dışındaki bir işletim sisteminde çalıştırırsanız şu
 çıktıyı alırsınız:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Kusura bakmayın! Bu programı yalnızca
-Windows&#39;ta kullanabilirsiniz!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Kusura bakmayın! Bu programı yalnızca</span>
+<span class="go">Windows&#39;ta kullanabilirsiniz!</span>
 </pre></div>
 </div>
 <p>Ama eğer bu program Windows işletim sisteminde çalıştırılırsa şu çıktıyı verir:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>Hoşgeldin Windows kullanıcısı!
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Hoşgeldin Windows kullanıcısı!</span>
 </pre></div>
 </div>
 <p>Böylece modül içindeki bir niteliğe erişmiş olduk. Yalnız burada asla
@@ -36253,7 +36368,7 @@ aktaralım:</p>
 </pre></div>
 </div>
 <p>Burada alacağımız çıktı şu olur:</p>
-<pre class="literal-block">'3.7.0 (default, 21.01.2022, 12:24:55)
+<pre class="literal-block">'3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux'</pre>
 <p>Gördüğünüz gibi, <code class="docutils literal notranslate"><span class="pre">sys</span></code> modülünün içindeki <cite>version</cite> niteliği bizim önceden
 tanımladığımız <cite>version</cite> değişkeniyle çakıştı ve herhangi bir uyarı vermeden,
@@ -40359,7 +40474,7 @@ herhangi bir niteliğine erişmesine gerek olmayan fonksiyonları, sınıf dış
 atmak yerine, birer statik metot olarak sınıf içine yerleştirebiliriz.</p>
 <p>Basit bir örnek verelim:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Mat</span><span class="p">():</span>
-    <span class="sd">&#39;&#39;&#39;Matematik işlemleri yapmamızı sağlayan</span>
+<span class="w">    </span><span class="sd">&#39;&#39;&#39;Matematik işlemleri yapmamızı sağlayan</span>
 <span class="sd">    bir sınıf.&#39;&#39;&#39;</span>
 
     <span class="nd">@staticmethod</span>
@@ -40401,7 +40516,7 @@ metotları epey kullanışlı hale getirir. Böylece sınıfı örneklemek zorun
 kalmadan, sınıf içindeki statik metotlara ulaşabiliriz.</p>
 <p>Elbette eğer isteseydik biz bu fonksiyonları şöyle de tanımlayabilirdik:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Mat</span><span class="p">():</span>
-    <span class="sd">&#39;&#39;&#39;Matematik işlemleri yapmamızı sağlayan</span>
+<span class="w">    </span><span class="sd">&#39;&#39;&#39;Matematik işlemleri yapmamızı sağlayan</span>
 <span class="sd">    bir sınıf.&#39;&#39;&#39;</span>
 
     <span class="k">def</span> <span class="nf">pi</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
@@ -40434,7 +40549,7 @@ bu şekilde tanımladığımızda, bunlara örnekler üzerinden erişebiliriz:</
 </div>
 <p>Aynı şekilde bunları sınıf metodu olarak da tanımlayabilirdik:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Mat</span><span class="p">():</span>
-    <span class="sd">&#39;&#39;&#39;Matematik işlemleri yapmamızı sağlayan</span>
+<span class="w">    </span><span class="sd">&#39;&#39;&#39;Matematik işlemleri yapmamızı sağlayan</span>
 <span class="sd">    bir sınıf.&#39;&#39;&#39;</span>
 
     <span class="nd">@classmethod</span>
@@ -45639,7 +45754,7 @@ gören Python, doğrudan doğruya bu sembolle eşleşen bir karakter dizisi
 aramak yerine, özel bir işlem gerçekleştirecektir. Yani “[ ]” sembolü
 kendisiyle eşleşmeyecektir…</p>
 <p>Python’da bulunan temel metakarakterleri topluca görelim:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>[ ] . \* + ? { } ^ $ | ( )
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[ ] . \* + ? { } ^ $ | ( )
 </pre></div>
 </div>
 <p>Doğrudur, yukarıdaki karakterler, çizgi romanlardaki küfürlere benziyor.
@@ -47746,13 +47861,13 @@ ondalıklı sayı olarak döndürüyor.</p>
 <h4>math.factorial()<a class="headerlink" href="#math-factorial" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
 <p>Verilen sayının faktoriyelini döndürüyor. Eğer verilen değer
 pozitif tam sayı değilse <cite>ValueError</cite> hatası veriyor.</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt; math.factorial(5)
-120
-&gt;&gt;&gt; math.factorial(-5)
-Traceback (most recent call last):
-File &quot;&lt;pyshell#10&gt;&quot;, line 1, in &lt;module&gt;
-    math.factorial(-5)
-ValueError: factorial() not defined for negative values
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">math</span><span class="o">.</span><span class="n">factorial</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+<span class="go">120</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">math</span><span class="o">.</span><span class="n">factorial</span><span class="p">(</span><span class="o">-</span><span class="mi">5</span><span class="p">)</span>
+<span class="gt">Traceback (most recent call last):</span>
+  File <span class="nb">&quot;&lt;pyshell#10&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
+<span class="w">    </span><span class="n">math</span><span class="o">.</span><span class="n">factorial</span><span class="p">(</span><span class="o">-</span><span class="mi">5</span><span class="p">)</span>
+<span class="gr">ValueError</span>: <span class="n">factorial() not defined for negative values</span>
 </pre></div>
 </div>
 </section>
@@ -47788,7 +47903,7 @@ negatif sayılarda ortaya çıkıyor.</p>
 </section>
 <section id="math-frexp">
 <h4>math.frexp()<a class="headerlink" href="#math-frexp" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
-<p>Bu fonksiyon aşağıdaki işlemin <cite>m</cite> ve <cite>e</cite> parametrelerini
+<p>Bu fonksiyon <cite>x</cite> bilindiğinde aşağıdaki denklemin <cite>m</cite> ve <cite>e</cite> parametrelerini
 bulmaya yarıyor. <cite>m</cite> değerinin mutlak değeri 0,5 ve 1 arasında
 bir değer alıyor.</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">m</span> <span class="o">*</span> <span class="mi">2</span> <span class="o">**</span> <span class="n">e</span>
@@ -50575,7 +50690,7 @@ sağlıyor.</p>
 <p>Bu da bize ‘anadizin’ içindeki alt dizinlerin isimlerini veriyor.</p>
 <p>Bir de <cite>kökdizin</cite> değişkeninin ne olduğuna bakalım:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">kökdizin</span><span class="p">,</span> <span class="n">altdizinler</span><span class="p">,</span> <span class="n">dosyalar</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">walk</span><span class="p">(</span><span class="s1">&#39;anadizin&#39;</span><span class="p">):</span>
-<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">yol</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">kökdizin</span><span class="p">)</span>
 <span class="gp">...</span>
 <span class="go">anadizin</span>
 <span class="go">anadizin\resimler</span>
@@ -50589,7 +50704,7 @@ birleştirerek bir dosyanın tam adresini elde edebiliriz.</p>
 <p>Dikkatlice bakın:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">kökdizin</span><span class="p">,</span> <span class="n">altdizinler</span><span class="p">,</span> <span class="n">dosyalar</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">walk</span><span class="p">(</span><span class="s1">&#39;anadizin&#39;</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="k">for</span> <span class="n">dosya</span> <span class="ow">in</span> <span class="n">dosyalar</span><span class="p">:</span>
-<span class="gp">... </span>            <span class="nb">print</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">sep</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="n">yol</span><span class="p">,</span> <span class="n">dosya</span><span class="p">]))</span>
+<span class="gp">... </span>            <span class="nb">print</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">sep</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="n">kökdizin</span><span class="p">,</span> <span class="n">dosya</span><span class="p">]))</span>
 <span class="gp">...</span>
 <span class="go">anadizin\dosya.doc</span>
 <span class="go">anadizin\dosya.jpeg</span>
@@ -50902,7 +51017,7 @@ tm_isdst=0)</p>
 </section>
 <section id="time">
 <h4>time()<a class="headerlink" href="#time" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
-<p><code class="docutils literal notranslate"><span class="pre">time()</span></code> fonksiyonu, zamanın başlangıcından, o anda içinde bulunduğumuz ana
+<p><code class="docutils literal notranslate"><span class="pre">time()</span></code> fonksiyonu, <a class="reference external" href="https://docs.python.org/3/library/time.html#epoch">epok</a>’tan itibaren, o anda içinde bulunduğumuz ana
 kadar geçen toplam saniye miktarını verir:</p>
 <div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
 
@@ -54308,7 +54423,7 @@ için yapar.</p>
 </pre></div>
 </div>
 <p>Takip eden seçenekler:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>-n N, --number=N
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>-n N, --number=N
 
     İfadenin kaç kez çalıştırılacağını belirler.
 
@@ -54434,7 +54549,7 @@ için yapar.</p>
 </div>
 <p><cite>timeit()</cite>’i tanımladığınız fonksiyonda kullanmak için önemli bir ifade içeren bir setup parametresi geçirebilirsiniz:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">test</span><span class="p">():</span>
-    <span class="sd">&quot;&quot;&quot;Test fonksiyonu&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Test fonksiyonu&quot;&quot;&quot;</span>
     <span class="n">L</span> <span class="o">=</span> <span class="p">[</span><span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100</span><span class="p">)]</span>
 
 <span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s1">&#39;__main__&#39;</span><span class="p">:</span>
@@ -54636,23 +54751,23 @@ parametrenin anlaşılamadığı konusunda kullanıcıyı bilgilendirip programd
 çıkıyoruz.</p>
 <p>Aşağıda, programımızın hangi komutlara hangi karşılıkları verdiğini
 görüyorsunuz:</p>
-<div class="highlight-py3 notranslate"><div class="highlight"><pre><span></span>C:\Users\fozgul\Belgelerim&gt; python deneme.py
-Gerekli parametreleri girmediniz!
-Çıkılıyor...
+<div class="highlight-doscon notranslate"><div class="highlight"><pre><span></span><span class="gp">C:\Users\fozgul\Belgelerim&gt;</span> python deneme.py
+<span class="go">Gerekli parametreleri girmediniz!</span>
+<span class="go">Çıkılıyor...</span>
 
-C:\Users\fozgul\Belgelerim&gt; python deneme.py -a
-Girdiğiniz parametre (-a) anlaşılamadı!
-Çıkılıyor...
+<span class="gp">C:\Users\fozgul\Belgelerim&gt;</span> python deneme.py -a
+<span class="go">Girdiğiniz parametre (-a) anlaşılamadı!</span>
+<span class="go">Çıkılıyor...</span>
 
-C:\Users\fozgul\Belgelerim&gt; python deneme.py -a -b
-Çok fazla parametre girdiniz!
-Çıkılıyor...
+<span class="gp">C:\Users\fozgul\Belgelerim&gt;</span> python deneme.py -a -b
+<span class="go">Çok fazla parametre girdiniz!</span>
+<span class="go">Çıkılıyor...</span>
 
-C:\Users\fozgul\Belgelerim&gt; python deneme.py -v
-Program sürümü: 0.8
+<span class="gp">C:\Users\fozgul\Belgelerim&gt;</span> python deneme.py -v
+<span class="go">Program sürümü: 0.8</span>
 
-C:\Users\fozgul\Belgelerim&gt; python deneme.py -V
-Program sürümü: 0.8
+<span class="gp">C:\Users\fozgul\Belgelerim&gt;</span> python deneme.py -V
+<span class="go">Program sürümü: 0.8</span>
 </pre></div>
 </div>
 </section>
@@ -54778,7 +54893,7 @@ göreceksiniz.</p>
 ayrıntılı bilgi verir:</p>
 <pre class="literal-block">&gt;&gt;&gt; sys.version
 
-'3.7.0 (default, 21.01.2022, 12:24:55)
+'3.7.0 (default, 10.06.2023, 12:24:55)
 [GCC 4.4.7 20120313 (Red Hat 4.4.7-3)] on linux'</pre>
 </section>
 <section id="sys-version-info">
@@ -55451,15 +55566,15 @@ new lines are replaced with one. If you wish to preserve multiple blank lines, a
 </pre></div>
 </div>
 <p>Çıktımız:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>usage: ilkprogram.py [-h] [--ilk_arguman ILK_ARGUMAN] ikinci_argüman
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">usage: ilkprogram.py [-h] [--ilk_arguman ILK_ARGUMAN] ikinci_argüman</span>
 
-positional arguments:
-  ikinci_argüman        İkinci argüman yardim mesajı! (default: [1, 2, 3])
+<span class="go">positional arguments:</span>
+<span class="go">  ikinci_argüman        İkinci argüman yardim mesajı! (default: [1, 2, 3])</span>
 
-optional arguments:
-  -h, --help            show this help message and exit
-  --ilk_arguman ILK_ARGUMAN
-                        Bu argüman varsayılan değeri 81! (default: 81)
+<span class="go">optional arguments:</span>
+<span class="go">  -h, --help            show this help message and exit</span>
+<span class="go">  --ilk_arguman ILK_ARGUMAN</span>
+<span class="go">                        Bu argüman varsayılan değeri 81! (default: 81)</span>
 </pre></div>
 </div>
 <p>Çıktımıza baktığımız zaman yardım mesajlarının yanında varsayılan olarak aldığı değerleri bize gösteriyor.</p>
@@ -55824,7 +55939,7 @@ her şeyi yapabilir, ancak çoğu eylem yalnızca <cite>parse_args()</cite> fonk
 </pre></div>
 </div>
 <p>Çıktımız:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>Namespace(types=[&lt;class &#39;str&#39;&gt;, &lt;class &#39;dict&#39;&gt;])
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go">Namespace(types=[&lt;class &#39;str&#39;&gt;, &lt;class &#39;dict&#39;&gt;])</span>
 </pre></div>
 </div>
 <ul class="simple">
@@ -56243,7 +56358,7 @@ Varsayılan olarak, konumsal argüman eylemleri için <cite>dest</cite> değeri 
 </div>
 <p>Gördüğünüz üzere colorama modülünün Fore, Back ve Style sınıflarının belirlenmiş nitelikleri ile herhangi bir karakter dizimizi birleştirip yazdırdığımızda niteliğe göre renkli yazılar elde ediyoruz. Fore yazının kendisi, Back arka planı, Style ise stilini ilgilendirir.</p>
 <p>Peki neden init fonksiyonunu çağırdık?</p>
-<p>İnit bildiğiniz üzere “initalization” (ilklendirme) sözcüğünün kısaltılmışıdır. Buradaki kullanımı da sözcük anlamıyla uyumludur. Yani bizim renklendirme işlemimizde birtakım ayarları yapmamız için bir başlangıçtır. Bunu yapmamız zorunludur. Yapmazsak kodlarımız renklenmeyecek, sadece renk kodu sadece ekrana bastırılacaktır.</p>
+<p>İnit bildiğiniz üzere “initalization” (ilklendirme) sözcüğünün kısaltılmışıdır. Buradaki kullanımı da sözcük anlamıyla uyumludur. Yani bizim renklendirme işlemimizde birtakım ayarları yapmamız için bir başlangıçtır. Bunu yapmamız zorunludur. Yapmazsak kodlarımız renklenmeyecek, sadece renk kodu ekrana bastırılacaktır.</p>
 <p>Bu noktada bir detaya değinelim: Bu Fore, Back ve Style sınıflarının belirlenmiş nitelikleri aslında alelade bir karakter dizisidir:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\033</span><span class="s1">[31m&#39;</span> <span class="o">+</span> <span class="s1">&#39;sade kırmızı yazı&#39;</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\033</span><span class="s1">[30m&#39;</span><span class="p">)</span> <span class="c1"># Ve yeniden öntanımlı renge döndük</span>
@@ -56281,17 +56396,17 @@ Varsayılan olarak, konumsal argüman eylemleri için <cite>dest</cite> değeri 
 <p>İnit fonksiyonunun birçok isimli argümanı bulunur:</p>
 <section id="autoreset-false">
 <h5>autoreset=False<a class="headerlink" href="#autoreset-false" title="Bu başlık için kalıcı bağlantı">¶</a></h5>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span>from colorama import Fore, init
-init(autoreset=False)
-print(Fore.RED + “Bu kırmızı olur ama;”)
-print(“Bunun rengi default’tur”)
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">colorama</span> <span class="kn">import</span> <span class="n">Fore</span><span class="p">,</span> <span class="n">init</span>
+<span class="n">init</span><span class="p">(</span><span class="n">autoreset</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">Fore</span><span class="o">.</span><span class="n">RED</span> <span class="o">+</span> <span class="s2">&quot;Bu kırmızı olur ama;&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Bunun rengi default&#39;tur&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span>from colorama import Fore, init
-init(autoreset=False) #Böyle yapsak da değişmez: init()
-#çünkü bu zaten öntanımlıdır
-print(Fore.RED+”Artık bundan sonra yazdırılan her şey değiştirilmediği sürece kırmızıdır”)
-print(“mesela bu kırmızı”)
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">colorama</span> <span class="kn">import</span> <span class="n">Fore</span><span class="p">,</span> <span class="n">init</span>
+<span class="n">init</span><span class="p">(</span><span class="n">autoreset</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="c1">#Böyle yapsak da değişmez: init()</span>
+<span class="c1">#çünkü bu zaten öntanımlıdır</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">Fore</span><span class="o">.</span><span class="n">RED</span><span class="o">+</span><span class="s2">&quot;Artık bundan sonra yazdırılan her şey değiştirilmediği sürece kırmızıdır&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;mesela bu kırmızı&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Diğerlerine ihtiyacınızın olmayacağını düşündüğümüz için buraya yazmadık.
@@ -56764,12 +56879,12 @@ kabuk açalım::
 <span class="go"># size bir hata çıktısı verecektir.</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Question</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="nb">id</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
 <span class="gt">Traceback (most recent call last):</span>
-    <span class="o">...</span>
+<span class="w">    </span><span class="o">...</span>
 <span class="gr">DoesNotExist</span>: <span class="n">Question matching query does not exist.</span>
 
-<span class="go"># Birincil anahtar aramalarda en çok kullanılan ifadedir, bundan dolayı</span>
-<span class="go"># Django birincil anahtar aramaları için bir kısayola sahip.</span>
-<span class="go"># Sonraki örnek şu kodla aynı :Question.objects.get(id=1).</span>
+<span class="x"># Birincil anahtar aramalarda en çok kullanılan ifadedir, bundan dolayı</span>
+<span class="x"># Django birincil anahtar aramaları için bir kısayola sahip.</span>
+<span class="x"># Sonraki örnek şu kodla aynı :Question.objects.get(id=1).</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Question</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">pk</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Question: What&#39;s up?&gt;</span>
 
@@ -57370,15 +57485,15 @@ yönlendirir. Bu görünümü yazalım:</p>
 <p>Bu part 3’te yazdığımız <cite>detail</cite> viewıyla hemen hemen aynı.
 Tek fark şablon adı. Bu gereksizliği daha sonra düzeltiriz.</p>
 <p>Şimdi <strong>polls/results.html</strong> şablonunu oluşturalım:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>&lt;h1&gt;{{ question.question_text }}&lt;/h1&gt;
+<div class="highlight-django notranslate"><div class="highlight"><pre><span></span><span class="x">&lt;h1&gt;</span><span class="cp">{{</span> <span class="nv">question.question_text</span> <span class="cp">}}</span><span class="x">&lt;/h1&gt;</span>
 
-&lt;ul&gt;
-{% for choice in question.choice_set.all %}
-    &lt;li&gt;{{ choice.choice_text }} -- {{ choice.votes }} vote{{ choice.votes|pluralize }}&lt;/li&gt;
-{% endfor %}
-&lt;/ul&gt;
+<span class="x">&lt;ul&gt;</span>
+<span class="cp">{%</span> <span class="k">for</span> <span class="nv">choice</span> <span class="k">in</span> <span class="nv">question.choice_set.all</span> <span class="cp">%}</span>
+<span class="x">    &lt;li&gt;</span><span class="cp">{{</span> <span class="nv">choice.choice_text</span> <span class="cp">}}</span><span class="x"> -- </span><span class="cp">{{</span> <span class="nv">choice.votes</span> <span class="cp">}}</span><span class="x"> vote</span><span class="cp">{{</span> <span class="nv">choice.votes</span><span class="o">|</span><span class="nf">pluralize</span> <span class="cp">}}</span><span class="x">&lt;/li&gt;</span>
+<span class="cp">{%</span> <span class="k">endfor</span> <span class="cp">%}</span>
+<span class="x">&lt;/ul&gt;</span>
 
-&lt;a href=&quot;{% url &#39;polls:detail&#39; question.id %}&quot;&gt;Vote again?&lt;/a&gt;
+<span class="x">&lt;a href=&quot;</span><span class="cp">{%</span> <span class="k">url</span> <span class="s1">&#39;polls:detail&#39;</span> <span class="nv">question.id</span> <span class="cp">%}</span><span class="x">&quot;&gt;Vote again?&lt;/a&gt;</span>
 </pre></div>
 </div>
 <p>Şimdi tarayıcında <cite>/polls/1/</cite> adresine git ve soruyu oyla. Her oy verdiğinizde
@@ -57442,7 +57557,7 @@ dosyasını aç ve buna benzer şekilde değiştir:</p>
     <span class="n">context_object_name</span> <span class="o">=</span> <span class="s1">&#39;latest_question_list&#39;</span>
 
     <span class="k">def</span> <span class="nf">get_queryset</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="sd">&quot;&quot;&quot;Return the last five published questions.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;Return the last five published questions.&quot;&quot;&quot;</span>
         <span class="k">return</span> <span class="n">Question</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">order_by</span><span class="p">(</span><span class="s1">&#39;-pub_date&#39;</span><span class="p">)[:</span><span class="mi">5</span><span class="p">]</span>
 
 
@@ -57549,17 +57664,17 @@ Yeni hali aşağıdaki gibi olmalı.</p>
 </div>
 <p>Bu şekilde ilk işlecimizi yazdık şimdi <cite>isim</cite> ve <cite>ulke</cite> adında iki tane anahtar değer döndürdük. Bu değerleri istediğimiz HTML sayfasında kullanabiliriz.
 Denemek için <cite>templates</cite> klasörü altında <cite>index.html</cite> oluşturalım ardından HTML dosyasmıza aşağıdaki kodu yazalım.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span>&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;head&gt;
-    &lt;title&gt;Django - İçerik İşlemcileri&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
+<div class="highlight-django notranslate"><div class="highlight"><pre><span></span><span class="x">&lt;!DOCTYPE html&gt;</span>
+<span class="x">&lt;html&gt;</span>
+<span class="x">&lt;head&gt;</span>
+<span class="x">    &lt;title&gt;Django - İçerik İşlemcileri&lt;/title&gt;</span>
+<span class="x">&lt;/head&gt;</span>
+<span class="x">&lt;body&gt;</span>
 
-&lt;p&gt;Merhaba, benim adım {{ isim }} ve şu an bu ülkedeyim: {{ ulke }} &lt;/p&gt;
+<span class="x">&lt;p&gt;Merhaba, benim adım </span><span class="cp">{{</span> <span class="nv">isim</span> <span class="cp">}}</span><span class="x"> ve şu an bu ülkedeyim: </span><span class="cp">{{</span> <span class="nv">ulke</span> <span class="cp">}}</span><span class="x"> &lt;/p&gt;</span>
 
-&lt;/body&gt;
-&lt;/html&gt;
+<span class="x">&lt;/body&gt;</span>
+<span class="x">&lt;/html&gt;</span>
 </pre></div>
 </div>
 <p>HTML sayfasımızı oluşturduktan
@@ -57605,33 +57720,33 @@ ana tema blogumuzu, tüm sayfalarda ortak olan diğer blok parçalarının yolla
 </pre></div>
 </div>
 <p>HTML Sayfamız:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>{% extends base_components %}
-{% block title %}İletişime Geç {% endblock %}
-{% block s_content %}
-    &lt;!-- s-content
-    ================================================== --&gt;
-    &lt;section class=&quot;s-content s-content--narrow&quot;&gt;
-        &lt;div class=&quot;row&quot;&gt;
-            &lt;div class=&quot;s-content__header col-full&quot;&gt;
-                &lt;h1 class=&quot;s-content__header-title&quot;&gt;
-                    İletişime Geç &lt;/h1&gt;
-            &lt;/div&gt; &lt;!-- end s-content__header --&gt;
-            &lt;div class=&quot;col-full s-content__main&quot;&gt;
-                &lt;h3&gt;Merhaba De :)&lt;/h3&gt;
-                &lt;p class=&quot;lead&quot;&gt;Sosyal medya hesapları üzerinden bana ulaşabilirsin. &lt;/p&gt;
-                &lt;ul class=&quot;s-content__author-social&quot; style=&quot;display: flex; justify-content: center&quot;&gt;
-                    {% for i in social %}
-                        &lt;li&gt;
-                            &lt;a href=&quot;{{ i.sm_url }}&quot; target=&quot;_blank&quot;&gt;&lt;i class=&quot;{{ i.sm_icon_class }}&quot;
-                                                                        style=&quot;font-size: 48px&quot;
-                                                                        aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/a&gt;
-                        &lt;/li&gt;
-                    {% endfor %}
-                &lt;/ul&gt;
-            &lt;/div&gt; &lt;!-- end s-content__main --&gt;
-        &lt;/div&gt; &lt;!-- end row --&gt;
-    &lt;/section&gt; &lt;!-- s-content --&gt;
-    &lt;{% endblock %}
+<div class="highlight-django notranslate"><div class="highlight"><pre><span></span><span class="cp">{%</span> <span class="k">extends</span> <span class="nv">base_components</span> <span class="cp">%}</span>
+<span class="cp">{%</span> <span class="k">block</span> <span class="nv">title</span> <span class="cp">%}</span><span class="x">İletişime Geç </span><span class="cp">{%</span> <span class="k">endblock</span> <span class="cp">%}</span>
+<span class="cp">{%</span> <span class="k">block</span> <span class="nv">s_content</span> <span class="cp">%}</span>
+<span class="x">    &lt;!-- s-content</span>
+<span class="x">    ================================================== --&gt;</span>
+<span class="x">    &lt;section class=&quot;s-content s-content--narrow&quot;&gt;</span>
+<span class="x">        &lt;div class=&quot;row&quot;&gt;</span>
+<span class="x">            &lt;div class=&quot;s-content__header col-full&quot;&gt;</span>
+<span class="x">                &lt;h1 class=&quot;s-content__header-title&quot;&gt;</span>
+<span class="x">                    İletişime Geç &lt;/h1&gt;</span>
+<span class="x">            &lt;/div&gt; &lt;!-- end s-content__header --&gt;</span>
+<span class="x">            &lt;div class=&quot;col-full s-content__main&quot;&gt;</span>
+<span class="x">                &lt;h3&gt;Merhaba De :)&lt;/h3&gt;</span>
+<span class="x">                &lt;p class=&quot;lead&quot;&gt;Sosyal medya hesapları üzerinden bana ulaşabilirsin. &lt;/p&gt;</span>
+<span class="x">                &lt;ul class=&quot;s-content__author-social&quot; style=&quot;display: flex; justify-content: center&quot;&gt;</span>
+<span class="x">                    </span><span class="cp">{%</span> <span class="k">for</span> <span class="nv">i</span> <span class="k">in</span> <span class="nv">social</span> <span class="cp">%}</span>
+<span class="x">                        &lt;li&gt;</span>
+<span class="x">                            &lt;a href=&quot;</span><span class="cp">{{</span> <span class="nv">i.sm_url</span> <span class="cp">}}</span><span class="x">&quot; target=&quot;_blank&quot;&gt;&lt;i class=&quot;</span><span class="cp">{{</span> <span class="nv">i.sm_icon_class</span> <span class="cp">}}</span><span class="x">&quot;</span>
+<span class="x">                                                                        style=&quot;font-size: 48px&quot;</span>
+<span class="x">                                                                        aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/a&gt;</span>
+<span class="x">                        &lt;/li&gt;</span>
+<span class="x">                    </span><span class="cp">{%</span> <span class="k">endfor</span> <span class="cp">%}</span>
+<span class="x">                &lt;/ul&gt;</span>
+<span class="x">            &lt;/div&gt; &lt;!-- end s-content__main --&gt;</span>
+<span class="x">        &lt;/div&gt; &lt;!-- end row --&gt;</span>
+<span class="x">    &lt;/section&gt; &lt;!-- s-content --&gt;</span>
+<span class="x">    &lt;</span><span class="cp">{%</span> <span class="k">endblock</span> <span class="cp">%}</span>
 </pre></div>
 </div>
 <p>Örnek HTML sayfamızda <cite>{% extends base_components %}</cite> ile <cite>base_components</cite> değişkenini içerik işlemcisinde tanımlamıştık, bu sayede bir daha
@@ -57879,10 +57994,10 @@ Gelen yorumlar kısmında ise başarıyla kaydedilen yorumlar yer alacak.</p>
 </div></blockquote>
 <p>Hazırladığımız modeli veritabanı şemamıza uygulayacağız.</p>
 <blockquote>
-<div><div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python manage.py makemigrations
+<div><div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>manage.py<span class="w"> </span>makemigrations
 </pre></div>
 </div>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python manage.py migrate
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>manage.py<span class="w"> </span>migrate
 </pre></div>
 </div>
 </div></blockquote>
@@ -59164,13 +59279,6 @@ bt-rl</p>
 <span class="kn">from</span> <span class="nn">kivy.uix.textinput</span> <span class="kn">import</span> <span class="n">TextInput</span>
 <span class="kn">from</span> <span class="nn">kivy.uix.checkbox</span> <span class="kn">import</span> <span class="n">CheckBox</span>
 
-<span class="c1"># coding: utf-8</span>
-
-<span class="kn">from</span> <span class="nn">kivy.app</span> <span class="kn">import</span> <span class="n">App</span>
-<span class="kn">from</span> <span class="nn">kivy.uix.label</span> <span class="kn">import</span> <span class="n">Label</span>
-<span class="kn">from</span> <span class="nn">kivy.uix.boxlayout</span> <span class="kn">import</span> <span class="n">BoxLayout</span>
-<span class="kn">from</span> <span class="nn">kivy.uix.button</span> <span class="kn">import</span> <span class="n">Button</span>
-<span class="kn">from</span> <span class="nn">kivy.uix.textinput</span> <span class="kn">import</span> <span class="n">TextInput</span>
 
 <span class="k">class</span> <span class="nc">Program</span><span class="p">(</span><span class="n">App</span><span class="p">):</span>
     <span class="k">def</span> <span class="nf">build</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
@@ -60174,15 +60282,15 @@ Daha sonra bu dosyaları <cite>Tornado</cite> ile çağırıp servis etmeliyiz.<
 <cite>Tornado</cite>’nun çağırıp değiştirmeden servis ettiği dosyalardır. Dinamik sayfalar
 ise <cite>Tornado</cite>’nun çağırdıktan sonra düzenleyip servis ettiği dosyalardır.</p>
 <p>Önce bir <cite>html</cite> dosyası oluşturalım, ardından bu dosyayı servis edelim.</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;head&gt;
-    &lt;title&gt;Merhaba Zalim Dünya&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;h1&gt;Merhaba Zalim Dünya&lt;/h1&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="cp">&lt;!DOCTYPE html&gt;</span>
+<span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Merhaba Zalim Dünya<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Merhaba Zalim Dünya<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </pre></div>
 </div>
 <p>Bu dosyayı “<cite>index.html</cite>” ismiyle <cite>torn</cite> klasörüme kaydedeceğim. Siz başka bir
@@ -60232,15 +60340,15 @@ bir hale dönüştürdük. Daha sonra <cite>write</cite> fonksiyonuyla sayfamız
 Değişiklik yapmak istediğimiz yeri 2 tane küme parantezi içinde bir isimle
 `Html</cite> dosyamızda kullanıyoruz. Hemen bir <cite>index.html</cite> dosyasını düzenleyerek bir
 örnek verelim.</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;head&gt;
-    &lt;title&gt;Merhaba {{ yazbel }}&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;h1&gt;Merhaba {{ yazbel }}&lt;/h1&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="cp">&lt;!DOCTYPE html&gt;</span>
+<span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Merhaba {{ yazbel }}<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+    <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Merhaba {{ yazbel }}<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </pre></div>
 </div>
 <p>Burada <cite>{{ yazbel }}</cite> yazarak <cite>yazbel</cite> isimli bir değişken tanımladık. Tabi ki
@@ -60292,18 +60400,18 @@ verecek şekilde düzenleyelim:</p>
 </div>
 <p>Hemen bu sayıları listeleyecek bir <cite>Template</cite> (Şablon) yazalım. Bu listede
 çift sayılar büyük, tek sayılar küçük gözüksün.</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span>&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;body&gt;
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="cp">&lt;!DOCTYPE html&gt;</span>
+<span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
     {% for sayı in yazbel %}
         {% if sayı%2==0 %}
-            &lt;h1&gt; {{ sayı }} &lt;/h1&gt;
+            <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span> {{ sayı }} <span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
         {% else %}
-            &lt;h4&gt; {{ sayı }} &lt;/h4&gt;
+            <span class="p">&lt;</span><span class="nt">h4</span><span class="p">&gt;</span> {{ sayı }} <span class="p">&lt;/</span><span class="nt">h4</span><span class="p">&gt;</span>
         {% end %}
     {% end %}
-&lt;/body&gt;
-&lt;/html&gt;
+<span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </pre></div>
 </div>
 <p>Gördüğünüz gibi genel olarak <cite>python</cite> ile çok benzer bir yapıya sahip ancak
@@ -60518,6 +60626,9 @@ hem de daha çok kişiye ulaşmasını sağlayacaktır.</p>
 <li><p><a class="reference internal" href="#adem-kurtipek" id="id51">Adem Kurtipek</a></p></li>
 <li><p><a class="reference internal" href="#ali-sezisli" id="id52">Ali Sezişli</a></p></li>
 <li><p><a class="reference internal" href="#ekrem-dincel" id="id53">Ekrem Dinçel</a></p></li>
+<li><p><a class="reference internal" href="#ramazan-sancar" id="id54">Ramazan Sancar</a></p></li>
+<li><p><a class="reference internal" href="#beyazit-uysal" id="id55">Beyazıt Uysal</a></p></li>
+<li><p><a class="reference internal" href="#ramazan-emre-osmanoglu" id="id56">Ramazan Emre Osmanoglu</a></p></li>
 </ul>
 </div>
 <section id="hakan-demiral">
@@ -61137,6 +61248,7 @@ düzeltildi.</p></li>
 <div><ul class="simple">
 <li><p>Birden fazla Python sürmümünün yönetilebilmesi için mevcut olan <code class="docutils literal notranslate"><span class="pre">pyenv</span></code> aracının kurulumu ve kullanımı hakkında rehber hazırlandı.</p></li>
 <li><p>Python2 desteğinin sonlandırılmasıyla ilgili ekleme yapıldı.</p></li>
+<li><p>f-string kullanımı hakkında detaylar ve örnekler eklendi.</p></li>
 </ul>
 </div></blockquote>
 </section>
@@ -61145,6 +61257,7 @@ düzeltildi.</p></li>
 <blockquote>
 <div><ul class="simple">
 <li><p>Fonksiyonlar konusundaki kod hatası düzeltildi.</p></li>
+<li><p>Colorama Modülündeki bir kod hatası ve yazım yanlışı düzeltildi.</p></li>
 </ul>
 </div></blockquote>
 </section>
@@ -61170,8 +61283,39 @@ düzeltildi.</p></li>
 <h3><a class="toc-backref" href="#id53">Ekrem Dinçel</a><a class="headerlink" href="#ekrem-dincel" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
 <blockquote>
 <div><ul class="simple">
-<li><p>Belgelerin tekrardan PDF ve EPUB olarak inşa edilmesini sağlandı.</p></li>
-<li><p>Bozuk linkleri düzeltildi.</p></li>
+<li><p>Belgelerin tekrardan PDF ve EPUB olarak inşa edilmesi sağlandı.</p></li>
+<li><p>Bozuk linkler düzeltildi.</p></li>
+</ul>
+</div></blockquote>
+</section>
+<section id="ramazan-sancar">
+<h3><a class="toc-backref" href="#id54">Ramazan Sancar</a><a class="headerlink" href="#ramazan-sancar" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<blockquote>
+<div><ul class="simple">
+<li><p>“Koşul Deyimleri” içerisinde tanıma uygun açıklama düzeltildi.</p></li>
+<li><p>LISENCE içinde yer alan hatalı (bozuk) bağlantı düzeltildi.</p></li>
+</ul>
+</div></blockquote>
+</section>
+<section id="beyazit-uysal">
+<h3><a class="toc-backref" href="#id55">Beyazıt Uysal</a><a class="headerlink" href="#beyazit-uysal" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<blockquote>
+<div><ul class="simple">
+<li><p>‘/Ucuncu_taraf_moduller/kivy_dersleri/widgets.rst’  dosyası altında bulunan bir kod bloğunda iki kez kütüphane importu giderildi.</p></li>
+<li><p>islecler.rst dosyası içerisinde bulunan “görüntülecektir” kelimesi “görüntülenecektir” olarak düzeltildi.</p></li>
+<li><p>kurulum.rst dosyası içerisinde bulunan “yazağımız” kelimesi “yazacağımız” olarak düzeltildi.</p></li>
+<li><p>donguler.rst altında yer alan ‘Dosyaların İçeriğini Karşılaştırma’ başlığında kod açıklama hatası düzeltildi.</p></li>
+<li><p>sozlukler.rst dosyasında yer alan ve sözlüklerin sıraya sahip olmasıyla ilgili not, HTML dosyasında hatalı bir görünüme sahipti, ancak bu sorun giderildi.</p></li>
+</ul>
+</div></blockquote>
+</section>
+<section id="ramazan-emre-osmanoglu">
+<h3><a class="toc-backref" href="#id56">Ramazan Emre Osmanoglu</a><a class="headerlink" href="#ramazan-emre-osmanoglu" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<blockquote>
+<div><ul class="simple">
+<li><p>Colorama dokumanlari eklendi.</p></li>
+<li><p>Pyperclip dokumanlari eklendi.</p></li>
+<li><p>Recursion dokumanindaki base case duzenlendi.</p></li>
 </ul>
 </div></blockquote>
 </section>
@@ -61214,29 +61358,29 @@ düzeltildi.</p></li>
 <div id="disqus_thread"></div>
 <script>
     /**
-     *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT 
-     *  THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR 
+     *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT
+     *  THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR
      *  PLATFORM OR CMS.
-     *  
-     *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT: 
+     *
+     *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT:
      *  https://disqus.com/admin/universalcode/#configuration-variables
      */
     /*
     var disqus_config = function () {
         // Replace PAGE_URL with your page's canonical URL variable
-        this.page.url = PAGE_URL;  
-        
+        this.page.url = PAGE_URL;
+
         // Replace PAGE_IDENTIFIER with your page's unique identifier variable
-        this.page.identifier = PAGE_IDENTIFIER; 
+        this.page.identifier = PAGE_IDENTIFIER;
     };
     */
-    
+
     (function() {  // REQUIRED CONFIGURATION VARIABLE: EDIT THE SHORTNAME BELOW
         var d = document, s = d.createElement('script');
-        
+
         // IMPORTANT: Replace EXAMPLE with your forum shortname!
         s.src = 'https://istihza.disqus.com/embed.js';
-        
+
         s.setAttribute('data-timestamp', +new Date());
         (d.head || d.body).appendChild(s);
     })();
@@ -61286,8 +61430,8 @@ Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" 
     </div> 
 
 <div class="footer">
-		&copy; Copyright 2007-2022, Fırat Özgül | <a href="https://yazbel.com">yazbel.com</a>.
-Son güncelleme: 22.01.2022.
+		&copy; Copyright 2007-2023, Fırat Özgül | <a href="https://yazbel.com">yazbel.com</a>.
+Son güncelleme: 10.06.2023.
 	<a href="http://sphinx-doc.org/">Sphinx</a> 4.2.0 kullanılarak oluşturuldu.
 <br>
 <br>
