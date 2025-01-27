@@ -3,7 +3,7 @@ Matplotlib
 
 Matplotlib, Python ile kullanılan bir veri görselleştirme kütüphanesidir. Kısaca bu kütüphane grafik çizdirebilmemize yarayan bir kütüphanedir. Finans uygulamaları, veri analizi, matematiksel fonksiyonların grafiklerinin çizimi, yapay zeka ve kişisel projeler gibi birçok şeyde kullanılabilir.
 
-Yapabileceğiniz bazı örnek projeler:
+Yapabileceğiniz bazı örnek projeler
 -------------------------------------
 
 1. **Hisse Senedi Analizi:**
@@ -26,7 +26,7 @@ Yapabileceğiniz bazı örnek projeler:
    - Matematiksel fonksiyonların grafiklerini çizme.
    - İstatistiksel dağılımları gösterme.
 
-Aynı zamanda kullanabileceğiniz grafik çeşitleri:
+Kullanabileceğiniz grafik çeşitleri
 ------------------------------------------------
 
 - **Çizgi Grafiği (Line Chart)**
