@@ -39,9 +39,8 @@ logo = join(statics, 'logo.png')
 
 # the full version, including alpha/beta/rc tags
 with open(join(_shared, "project_version.txt"), "r") as f:
-	_versions = list(map(lambda x: x[:-1] if x.endswith("\n") else x, f))
-	_version = _versions[-1]
-	release = _version
+	_versions = [line.rstrip("\n") for line in f]
+release = _versions[-1]
 
 # general configuration
 extensions = ["sphinx.ext.githubpages"]

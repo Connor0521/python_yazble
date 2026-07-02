@@ -1,6 +1,7 @@
 # see https://stackoverflow.com/questions/287871/how-do-i-print-colored-text-to-the-terminal
 # and https://stackoverflow.com/questions/2048509/how-to-echo-with-different-colors-in-the-windows-command-line
 import os
+import re
 from functools import wraps
 
 # System call to enable colors
@@ -26,16 +27,16 @@ class Styles:
 END = '\033[0m'
 
 class Modify:
-    def __init__(self, color = '', style = ''):
+    def __init__(self, color='', style=''):
         self.color = color
         self.style = style
 
     def __enter__(self):
-        print(self.color + self.style, end = "")
+        print(self.color + self.style, end="")
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
-        print(END, end = "")
+        print(END, end="")
         return False
 
 def guard(f):
@@ -43,10 +44,8 @@ def guard(f):
     def g(*args, **kwargs):
         try:
             return f(*args, **kwargs)
-        except BaseException as e:
-            raise e
         finally:
-            print(END, end = "")
+            print(END, end="")
     return g
 
 def with_modifiers(*modifiers):
@@ -54,7 +53,7 @@ def with_modifiers(*modifiers):
         @wraps(f)
         @guard
         def g(*args, **kwargs):
-            print(*modifiers, sep = "", end = "")
+            print(*modifiers, sep="", end="")
             f(*args, **kwargs)
         return g
     return util
@@ -83,39 +82,30 @@ def bold(*args, **kwargs):
 def header(*args, **kwargs):
     print(*args, **kwargs)
 
-def _split_without_removing(text, delimeter):
-    iterator = iter(text.split(delimeter))
-    try:
-        l = [next(iterator)]
-        while True:
-            i = next(iterator)
-            l.append(delimeter)
-            l.append(i)
-    except StopIteration:
-        pass
-    return l
+def _split_without_removing(text, delimiter):
+    return re.split(f'({re.escape(delimiter)})', text)
 
-def _split_multiple_without_removing(text, delimeters):
-    text = [text]
-    for delimeter in delimeters:
-        temp = []
-        for t in text:
-            temp.extend(_split_without_removing(t, delimeter))
-        text = temp
-    return text
+def _split_multiple_without_removing(text, delimiters):
+    parts = [text]
+    for delimiter in delimiters:
+        split_parts = []
+        for part in parts:
+            split_parts.extend(_split_without_removing(part, delimiter))
+        parts = split_parts
+    return parts
 
-def modify_text(text, words, color = '', replacement_rule = lambda x: x):
-    t = ""
+def modify_text(text, words, color='', replacement_rule=lambda x: x):
+    parts = []
     for word in _split_multiple_without_removing(text, words):
         if word in words:
-            t += color + replacement_rule(word) + END
+            parts.append(color + replacement_rule(word) + END)
         else:
-            t += word
-    return t
+            parts.append(word)
+    return ''.join(parts)
 
-def modified_print(text, color_mapping, replacement_rule = lambda x: x):
+def modified_print(text, color_mapping, replacement_rule=lambda x: x):
     for words, color in color_mapping.items():
-        text = modify_text(text, words, color, replacement_rule = replacement_rule)
+        text = modify_text(text, words, color, replacement_rule=replacement_rule)
     guarded_print(text)
 
 if __name__ == "__main__":
@@ -123,4 +113,4 @@ if __name__ == "__main__":
     modified_print("Colors here!", {
         ("lors", "he"): Colors.YELLOW,
         ("Co", "re!"): Colors.RED,
-        })
+    })

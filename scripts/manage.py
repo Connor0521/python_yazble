@@ -1,9 +1,14 @@
 import os
-from os.path import join
-from functools import wraps
-from color import error, warning, success, Styles, Colors, modify_text
-from difflib import SequenceMatcher
+import subprocess
 import sys
+import webbrowser
+from difflib import get_close_matches
+from functools import wraps
+from os.path import join
+from threading import Event, Thread
+from time import sleep
+
+from color import Colors, Styles, error, modify_text, success, warning
 
 root = os.path.abspath(".")
 shared = join(root, "shared")
@@ -33,14 +38,14 @@ class App:
 		return util
 
 	def run(self, args):
-		if len(args) == 0:
+		if not args:
 			if self.configurations["default"] is None:
-				error(f"No argument is passed.")
+				error("No argument is passed.")
 				return
 			command = self.configurations["default"]
 			arg = ()
 		elif len(args) > 2:
-			error(f"No more than two args is required.")
+			error("No more than two args is required.")
 			return
 		else:
 			command, *arg = args
@@ -53,37 +58,29 @@ class App:
 		if not arg:
 			try:
 				procedure()
-			except TypeError as e:
-				raise e
+			except TypeError:
 				error(f"{command!r} command requires an argument but none were given.")
 			return
 
 		arg = arg[0]
 		if arg in expected_args:
 			procedure(arg)
-		else:
-			if not expected_args:
-				error(f"{command!r} command takes no argument.")
-				return
-			match = self.find_similar(arg, expected_args)
-			error(f"{command!r} command have no argument named {arg!r}.")
-			if match is not None:
-				error(f"Did you perhaps meant {match!r}?")
+			return
+
+		if not expected_args:
+			error(f"{command!r} command takes no argument.")
+			return
+
+		match = self.find_similar(arg, expected_args)
+		error(f"{command!r} command have no argument named {arg!r}.")
+		if match is not None:
+			error(f"Did you perhaps meant {match!r}?")
 
 	@classmethod
 	def find_similar(cls, name, pool):
-		matcher = SequenceMatcher()
-		matcher.set_seq1(name.casefold())
-		ratios = {}
-		for p in pool:
-			matcher.set_seq2(p.casefold())
-			ratio = matcher.ratio()
-			ratios[ratio] = p
-		m = max(ratios)
-		if m > 0.6:
-			return ratios[m]
-		else:
-			return None
+		folded = {item.casefold(): item for item in pool}
+		matches = get_close_matches(name.casefold(), folded, n=1, cutoff=0.6)
+		return folded[matches[0]] if matches else None
 
 	def get_command(self, name):
 		try:
@@ -97,26 +94,23 @@ class App:
 
 	@classmethod
 	def create_status_animation(cls, style, msg):
-		from threading import Thread, Event
-		from time import sleep
-
 		def status_animation():
-			style(msg, end="", flush = True)
+			style(msg, end="", flush=True)
 			dot = 1
 			while True:
 				if dot > 3:
-					style("\r" + msg + " " * dot + "\b" * dot, end="", flush = True)
+					style("\r" + msg + " " * dot + "\b" * dot, end="", flush=True)
 					dot = 1
-				style(".", end = "", flush = True)
+				style(".", end="", flush=True)
 				dot += 1
 
 				if event.is_set():
-					style("\r" + " " * (len(msg) + dot-1) + "\r", end="")
+					style("\r" + " " * (len(msg) + dot - 1) + "\r", end="")
 					break
 				sleep(0.5)
 
 		event = Event()
-		t = Thread(daemon = True, target=status_animation)
+		t = Thread(daemon=True, target=status_animation)
 		t.start()
 
 		def finish():
@@ -127,45 +121,40 @@ class App:
 
 	@classmethod
 	def call(cls, cmd, jobname):
-		import subprocess
-
 		stop_animation = cls.create_status_animation(print, f"Building {jobname}")
 
-		err = subprocess.PIPE
-		out = subprocess.PIPE
-		p = subprocess.run(cmd, shell=True, stdout=out, stderr=err)
+		p = subprocess.run(cmd, shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
 		stop_animation()
 
-		error(p.stderr.decode(), end = "")
-		if not p.stderr:
-			success(f"Built {jobname}.")
-			return True
-		else:
+		if p.stderr:
+			error(p.stderr.decode(), end="")
 			warning(f"There were errors while building {jobname}.")
 			return False
 
+		success(f"Built {jobname}.")
+		return True
+
 app = App()
-app.configure(default = "help")
+app.configure(default="help")
 
 @app.command("release", "dev", "all")
-def build(app, job = "debug"):
+def build(app, job="debug"):
 	"""Builds the docs. Builds them in all available formats if [release] or [all] argument is given.
 			* Increases the project version if [release] argument is given.
 			* Opens the docs/index.html in browser if [dev] argument is given.
 			* Moves them to where they are needed if [release] or [dev] argument is given."""
 
-	# should we do that at the start so that it affects this release or at the end so that it doesn't run if there is an exception?
 	if job == "release":
 		version('patch')
 
 	print("Starting the build process.")
-	p = app.call("make html", "HTML")
+	app.call("make html", "HTML")
 
 	if job in ("release", "all"):
-		p = app.call("make singlehtml", "HTML (single file)")
-		p = app.call("make latexpdf", "PDF") # TODO: this job never finishes because latexpdf waits for input on syntax errors
-		p = app.call("make epub", "EPUB")
+		app.call("make singlehtml", "HTML (single file)")
+		app.call("make latexpdf", "PDF")  # TODO: this job never finishes because latexpdf waits for input on syntax errors
+		app.call("make epub", "EPUB")
 
 	if job in ("debug", "all"):
 		return
@@ -177,27 +166,26 @@ def build(app, job = "debug"):
 @app.command()
 def view(app):
 	"Opens the docs/index.html in browser."
-	import webbrowser
 	webbrowser.open(index_file, new=0, autoraise=True)
 	success("Opened the docs/index.html in browser.")
-	
+
 @app.command()
 def checklinks(app):
 	"Check the links and fix them manually."
 	print("Checking the links.")
-	p = app.call("make linkcheck", "linkcheck")
-	if p:
+	if app.call("make linkcheck", "linkcheck"):
 		import linkfix
 
 @app.command("major", "minor", "patch", "downgrade")
-def version(app, field = "display"):
+def version(app, field="display"):
 	"""Upgrades or downgrades the project version with respect to the specified argument ([major], [minor], [patch] or [downgrade]).
 			* Displays the current version if no argument is passed."""
 	with open(version_file, "r") as f:
-		versions = list(map(lambda x: x[:-1] if x.endswith("\n") else x, f))
+		versions = [line.rstrip("\n") for line in f]
 
 	if field == "display":
-		return print("Project version:", versions[-1])
+		print("Project version:", versions[-1])
+		return
 
 	if field == "downgrade":
 		if len(versions) == 1:
@@ -206,40 +194,38 @@ def version(app, field = "display"):
 		versions.pop()
 		success(f"Downgraded the version to {versions[-1]}.")
 	else:
-		version = list(map(int, versions[-1].split(".")))
+		parts = list(map(int, versions[-1].split(".")))
 		index = ("major", "minor", "patch").index(field)
 
-		version[index] += 1
+		parts[index] += 1
 		for i in range(index + 1, 3):
-			version[i] = 0
-		version = ".".join(map(str, version))
-		versions.append(version)
-		success(f"Upgraded the version to {version}.")
+			parts[i] = 0
+		new_version = ".".join(map(str, parts))
+		versions.append(new_version)
+		success(f"Upgraded the version to {new_version}.")
 
 	with open(version_file, "w") as f:
 		f.write("\n".join(versions))
 
 def highlight_arguments(procedure):
 	doc = procedure[0].__doc__
-	words = tuple(map(lambda x: f"[{x}]", procedure[1]))
-	return modify_text(doc, words = words, color = Styles.UNDERLINE + Colors.CYAN, replacement_rule = lambda x: x[1:-1])
+	words = tuple(f"[{x}]" for x in procedure[1])
+	return modify_text(doc, words=words, color=Styles.UNDERLINE + Colors.CYAN, replacement_rule=lambda x: x[1:-1])
 
 @app.command(*app.procedures, "help")
-def help(app, method = None):
+def help(app, method=None):
 	"""Displays a help message for the given argument."""
 	if method is None:
 		print("Valid arguments for the application:\n")
-		for i in app.procedures:
-			print(f"- {i:<20}" + highlight_arguments(app.procedures[i]))
+		for name in app.procedures:
+			print(f"- {name:<20}" + highlight_arguments(app.procedures[name]))
 			print()
 	else:
 		print(f"{method}:", highlight_arguments(app.procedures[method]))
 
 if __name__ == "__main__":
-	import sys
-	args = sys.argv[1:]
 	try:
-		app.run(args)
+		app.run(sys.argv[1:])
 	except KeyboardInterrupt:
 		print()
 		warning("Received CTRL+C, shutting down.")
